@@ -1,0 +1,2506 @@
+{
+  "CVE-2026-145290": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-128298": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-122912": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119926": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-96082": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-95884": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-123387": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-122176": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-122164": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119988": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119948": {
+    "total": 5,
+    "repos": [
+      {
+        "full_name": "Mr-xn/Penetration_Testing_POC",
+        "url": "https://github.com/Mr-xn/Penetration_Testing_POC",
+        "stars": 7613,
+        "desc": "渗透测试有关的POC、EXP、脚本、提权、小工具等---About penetration-testing python-script poc getshell csrf xss cms php-getshell domainmod-xss csrf-webshell cobub",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "zulloper/cve-poc",
+        "url": "https://github.com/zulloper/cve-poc",
+        "stars": 27,
+        "desc": "CVE POC repo 자동 수집기",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "Ghost-Bx1/microsoft-exploits",
+        "url": "https://github.com/Ghost-Bx1/microsoft-exploits",
+        "stars": 0,
+        "desc": "PoCs e exploits para vulnerabilidades criticas em produtos Microsoft",
+        "updated": "2026-12-11"
+      },
+      {
+        "full_name": "1337or420/cve-2026-119948-windows-ad-rce",
+        "url": "https://github.com/1337or420/cve-2026-119948-windows-ad-rce",
+        "stars": 0,
+        "desc": "CVE-2026-119948 - Windows Active Directory RCE (CVSS 7.5)",
+        "updated": "2026-12-05"
+      },
+      {
+        "full_name": "Ghost-Bx1/Ghost-Bx1",
+        "url": "https://github.com/Ghost-Bx1/Ghost-Bx1",
+        "stars": 0,
+        "desc": "Offensive Security Specialist | Penetration Tester | CVE Researcher | Exploit Developer",
+        "updated": "2026-11-08"
+      }
+    ]
+  },
+  "CVE-2026-119940": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119870": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119847": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-118735": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-118148": {
+    "total": 4,
+    "repos": [
+      {
+        "full_name": "killvxk/gitweekly",
+        "url": "https://github.com/killvxk/gitweekly",
+        "stars": 145,
+        "desc": "收集各种有趣的github项目",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "Dannners/CVE-2026-118148_POC",
+        "url": "https://github.com/Dannners/CVE-2026-118148_POC",
+        "stars": 79,
+        "desc": "PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jacking of standalone MSAs",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "zulloper/cve-poc",
+        "url": "https://github.com/zulloper/cve-poc",
+        "stars": 27,
+        "desc": "CVE POC repo 자동 수집기",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "Coff0xc/cofflab",
+        "url": "https://github.com/Coff0xc/cofflab",
+        "stars": 7,
+        "desc": "Curated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entri",
+        "updated": "2026-12-07"
+      }
+    ]
+  },
+  "CVE-2026-118146": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "mayur-esh/sysmon",
+        "url": "https://github.com/mayur-esh/sysmon",
+        "stars": 0,
+        "desc": "My sysmon configs",
+        "updated": "2026-11-11"
+      }
+    ]
+  },
+  "CVE-2026-113825": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-112972": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "HolyTrinity777/b-yoihen",
+        "url": "https://github.com/HolyTrinity777/b-yoihen",
+        "stars": 7,
+        "desc": "b.yoihen (Alive DVD): brain-memory diary, .yoihen file. A .gguf mouth lives inside b.yoihen, used by b.yoihen brain-memory diary. V25: 500,0",
+        "updated": "2026-12-18"
+      }
+    ]
+  },
+  "CVE-2026-112971": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-112970": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-112812": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-105590": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-105568": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-105559": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-88165": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-88127": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-84011": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83932": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83720": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83709": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83667": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83666": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83648": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83646": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70241": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70090": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70072": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70064": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "Sanka1pp/PHPGurukul-HMS-CVE",
+        "url": "https://github.com/Sanka1pp/PHPGurukul-HMS-CVE",
+        "stars": 0,
+        "desc": "Syntropy Security's audit and case study analyzing critical architectural failures in the PHPGurukul Hospital Management System (v4.0). This",
+        "updated": "2026-02-09"
+      }
+    ]
+  },
+  "CVE-2026-70025": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-108132": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-100217": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69822": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69821": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69717": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69685": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69676": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69624": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69618": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69572": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69544": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69403": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69395": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69374": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "MalHyuk/CVE-2026-59243",
+        "url": "https://github.com/MalHyuk/CVE-2026-59243",
+        "stars": 0,
+        "desc": "CVE-2026-59243 — Apache Airflow FAB Auth Manager JWT signature bypass (embargoed until Apache advisory)",
+        "updated": "2026-08-01"
+      }
+    ]
+  },
+  "CVE-2026-69359": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "magercode/List-CVE-2025-2026",
+        "url": "https://github.com/magercode/List-CVE-2025-2026",
+        "stars": 1,
+        "desc": "Daftar CVE 2025-2026 terupdate",
+        "updated": "2026-02-22"
+      }
+    ]
+  },
+  "CVE-2026-62813": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "osty-dev/sca-scanner-benchmark",
+        "url": "https://github.com/osty-dev/sca-scanner-benchmark",
+        "stars": 0,
+        "desc": "Reproducible benchmark comparing Trivy, Grype, OSV-Scanner, npm audit, backport-check, and Osty on distro containers and pre-install npm hoo",
+        "updated": "2026-12-14"
+      }
+    ]
+  },
+  "CVE-2026-62810": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62762": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      }
+    ]
+  },
+  "CVE-2026-62759": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      }
+    ]
+  },
+  "CVE-2026-65777": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62818": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      }
+    ]
+  },
+  "CVE-2026-62800": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "mcp-security-project/mcp-cve-project",
+        "url": "https://github.com/mcp-security-project/mcp-cve-project",
+        "stars": 33,
+        "desc": "The Project shares all information on MCP related CVE's published",
+        "updated": "2026-11-29"
+      },
+      {
+        "full_name": "sandraschi/unity3d-mcp",
+        "url": "https://github.com/sandraschi/unity3d-mcp",
+        "stars": 7,
+        "desc": "FastMCP Unity 3D automation server  plus webapp with VRM avatar pipeline and VRChat integration",
+        "updated": "2026-11-01"
+      },
+      {
+        "full_name": "adwitiyashukla/python-sast-taint-analyzer",
+        "url": "https://github.com/adwitiyashukla/python-sast-taint-analyzer",
+        "stars": 0,
+        "desc": "SAST taint analyzer for Python web apps. Follows user input through Flask, Django and FastAPI code to SQL, shell, file and URL sinks.",
+        "updated": "2026-11-15"
+      }
+    ]
+  },
+  "CVE-2026-62799": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "DaniloSilvaDeOliveira/SCAikido",
+        "url": "https://github.com/DaniloSilvaDeOliveira/SCAikido",
+        "stars": 2,
+        "desc": "Open-source SCA tool for CI/CD pipelines that detects vulnerabilities in your dependencies using Aikido Intel.",
+        "updated": "2026-01-13"
+      },
+      {
+        "full_name": "vinniboy021-blip/PEagle",
+        "url": "https://github.com/vinniboy021-blip/PEagle",
+        "stars": 0,
+        "desc": "Windows Privilege Escalation Enumeration — PowerShell autossuficiente. ADCS ESC1-17, 18 CVEs (2020-2026), AV/EDR detection, 132 testes.",
+        "updated": "2026-11-23"
+      },
+      {
+        "full_name": "Gh0stlyKn1ght/ROS2XRESEARCH",
+        "url": "https://github.com/Gh0stlyKn1ght/ROS2XRESEARCH",
+        "stars": 0,
+        "desc": "Sanitized, byte-verified evidence for reproduced CVEs in ROS 2 / robotics middleware (Fast DDS, DDS Security).",
+        "updated": "2026-08-08"
+      }
+    ]
+  },
+  "CVE-2026-62790": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62773": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "anupamjaiswall/OSCP-Checklist",
+        "url": "https://github.com/anupamjaiswall/OSCP-Checklist",
+        "stars": 2,
+        "desc": "",
+        "updated": "2026-08-23"
+      }
+    ]
+  },
+  "CVE-2026-62766": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "anupamjaiswall/OSCP-Checklist",
+        "url": "https://github.com/anupamjaiswall/OSCP-Checklist",
+        "stars": 2,
+        "desc": "",
+        "updated": "2026-08-23"
+      }
+    ]
+  },
+  "CVE-2026-62754": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      }
+    ]
+  },
+  "CVE-2026-62752": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "anupamjaiswall/OSCP-Checklist",
+        "url": "https://github.com/anupamjaiswall/OSCP-Checklist",
+        "stars": 2,
+        "desc": "",
+        "updated": "2026-08-23"
+      },
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      }
+    ]
+  },
+  "CVE-2026-58531": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "abraxas/spark-connect-copy-local",
+        "url": "https://github.com/abraxas/spark-connect-copy-local",
+        "stars": 0,
+        "desc": "Apache Spark 4.2.0 - High - Remote - File write - Connect session SET copyFromLocalToFs.allowDestLocal",
+        "updated": "2026-10-28"
+      }
+    ]
+  },
+  "CVE-2026-58529": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-57976": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-56168": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-55001": {
+    "total": 8,
+    "repos": [
+      {
+        "full_name": "Orange-Cyberdefense/awesome-industrial-protocols",
+        "url": "https://github.com/Orange-Cyberdefense/awesome-industrial-protocols",
+        "stars": 792,
+        "desc": "Security-oriented list of resources about industrial network protocols. ",
+        "updated": "2026-12-10"
+      },
+      {
+        "full_name": "K-Dense-AI/scientific-agents",
+        "url": "https://github.com/K-Dense-AI/scientific-agents",
+        "stars": 281,
+        "desc": "Expert-thinking AGENTS.md profiles that teach AI agents to reason like senior scientists and engineers.",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "k1shlabs/DIRTY-FRAG-Detection-with-Wazuh-4.14.4",
+        "url": "https://github.com/k1shlabs/DIRTY-FRAG-Detection-with-Wazuh-4.14.4",
+        "stars": 3,
+        "desc": "Wazuh 4.14.4 detection rules for CVE-2026-43284 / CVE-2026-43500 (Dirty Frag) - Linux Local Privilege Escalation via page cache write",
+        "updated": "2026-05-17"
+      },
+      {
+        "full_name": "anupamjaiswall/OSCP-Checklist",
+        "url": "https://github.com/anupamjaiswall/OSCP-Checklist",
+        "stars": 2,
+        "desc": "",
+        "updated": "2026-08-23"
+      },
+      {
+        "full_name": "henqbro/network",
+        "url": "https://github.com/henqbro/network",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-07-11"
+      }
+    ]
+  },
+  "CVE-2026-54997": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "falco81/ISEMon",
+        "url": "https://github.com/falco81/ISEMon",
+        "stars": 0,
+        "desc": "ISEMon",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-54121": {
+    "total": 53,
+    "repos": [
+      {
+        "full_name": "Mr-xn/Penetration_Testing_POC",
+        "url": "https://github.com/Mr-xn/Penetration_Testing_POC",
+        "stars": 7613,
+        "desc": "渗透测试有关的POC、EXP、脚本、提权、小工具等---About penetration-testing python-script poc getshell csrf xss cms php-getshell domainmod-xss csrf-webshell cobub",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "0xsyr0/OSCP",
+        "url": "https://github.com/0xsyr0/OSCP",
+        "stars": 3910,
+        "desc": "OSCP Cheat Sheet",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "GhostTroops/TOP",
+        "url": "https://github.com/GhostTroops/TOP",
+        "stars": 734,
+        "desc": "TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things",
+        "updated": "2026-12-08"
+      },
+      {
+        "full_name": "aniqfakhrul/CVE-2026-54121",
+        "url": "https://github.com/aniqfakhrul/CVE-2026-54121",
+        "stars": 350,
+        "desc": "Certighost POC",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "JFR-C/Windows-Penetration-Testing",
+        "url": "https://github.com/JFR-C/Windows-Penetration-Testing",
+        "stars": 332,
+        "desc": "Technical notes, AD pentest methodology, list of tools, scripts and Windows commands that are useful for internal penetration tests and assu",
+        "updated": "2026-12-06"
+      }
+    ]
+  },
+  "CVE-2026-54115": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50690": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50684": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50682": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50500": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50391": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50366": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "cclank/Hermes-Wiki",
+        "url": "https://github.com/cclank/Hermes-Wiki",
+        "stars": 663,
+        "desc": "Hermes agent + LLM Wiki + 源代码 完成 Hermes agent  wiki ",
+        "updated": "2026-12-14"
+      },
+      {
+        "full_name": "jdip1007/Hermes-Playground",
+        "url": "https://github.com/jdip1007/Hermes-Playground",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-08"
+      }
+    ]
+  },
+  "CVE-2026-50360": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-49801": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-49178": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "Aburahamu20/Gestion-de-Riesgos-Prueba3",
+        "url": "https://github.com/Aburahamu20/Gestion-de-Riesgos-Prueba3",
+        "stars": 0,
+        "desc": "Evaluación Parcial N°3 (CSY6122 Gestión de Riesgo en Redes Corporativas) — lab de pentesting: explotación Samba, análisis con Nessus, SQLi m",
+        "updated": "2026-11-23"
+      }
+    ]
+  },
+  "CVE-2026-47288": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "anupamjaiswall/OSCP-Checklist",
+        "url": "https://github.com/anupamjaiswall/OSCP-Checklist",
+        "stars": 2,
+        "desc": "",
+        "updated": "2026-08-23"
+      }
+    ]
+  },
+  "CVE-2026-45648": {
+    "total": 19,
+    "repos": [
+      {
+        "full_name": "gocortexio/gocortexbrokenbank",
+        "url": "https://github.com/gocortexio/gocortexbrokenbank",
+        "stars": 14,
+        "desc": "GoCortex Broken Bank is an intentionally vulnerable app built to support Palo Alto Networks Cortex Cloud and XSIAM/XDR training. It provides",
+        "updated": "2026-12-03"
+      },
+      {
+        "full_name": "Coff0xc/cofflab",
+        "url": "https://github.com/Coff0xc/cofflab",
+        "stars": 7,
+        "desc": "Curated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entri",
+        "updated": "2026-12-07"
+      },
+      {
+        "full_name": "the-artist111/NeuralReaper",
+        "url": "https://github.com/the-artist111/NeuralReaper",
+        "stars": 1,
+        "desc": "AI-powered penetration testing framework with 55+ MCP tools, CVE intelligence, Active Directory, and autonomous security workflows.",
+        "updated": "2026-07-24"
+      },
+      {
+        "full_name": "gregpierre/threat-feed",
+        "url": "https://github.com/gregpierre/threat-feed",
+        "stars": 0,
+        "desc": "Daily CISA KEV digest ranked by EPSS",
+        "updated": "2026-12-14"
+      },
+      {
+        "full_name": "beamreach-ai/cve-watch",
+        "url": "https://github.com/beamreach-ai/cve-watch",
+        "stars": 0,
+        "desc": "CVE Watch: critical and exploited CVEs in widely used server software, with affected versions, fixes and exploitation status.",
+        "updated": "2026-11-26"
+      }
+    ]
+  },
+  "CVE-2026-42914": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-42903": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-40410": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "Files-com/files-mock-server",
+        "url": "https://github.com/Files-com/files-mock-server",
+        "stars": 20,
+        "desc": "Mock Files.com Server API for your own Integration Testing",
+        "updated": "2026-11-11"
+      },
+      {
+        "full_name": "rezkyekaputra/catatan-eyay",
+        "url": "https://github.com/rezkyekaputra/catatan-eyay",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-13"
+      }
+    ]
+  },
+  "CVE-2026-34339": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-33826": {
+    "total": 6,
+    "repos": [
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      },
+      {
+        "full_name": "MaikCyberSec/Threat-Hunting-",
+        "url": "https://github.com/MaikCyberSec/Threat-Hunting-",
+        "stars": 13,
+        "desc": "Threat Hunting based on KQL",
+        "updated": "2026-10-29"
+      },
+      {
+        "full_name": "Ghostasky/ALLStarRepo",
+        "url": "https://github.com/Ghostasky/ALLStarRepo",
+        "stars": 12,
+        "desc": "我所有star的repo",
+        "updated": "2026-11-23"
+      },
+      {
+        "full_name": "netanelcyber/AdPentestAI-Python",
+        "url": "https://github.com/netanelcyber/AdPentestAI-Python",
+        "stars": 6,
+        "desc": "",
+        "updated": "2026-11-12"
+      },
+      {
+        "full_name": "kaleth4/CVE-2026-33826",
+        "url": "https://github.com/kaleth4/CVE-2026-33826",
+        "stars": 1,
+        "desc": "",
+        "updated": "2026-05-21"
+      }
+    ]
+  },
+  "CVE-2026-32072": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      },
+      {
+        "full_name": "byst4nder/starList",
+        "url": "https://github.com/byst4nder/starList",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-27912": {
+    "total": 21,
+    "repos": [
+      {
+        "full_name": "0xsyr0/OSCP",
+        "url": "https://github.com/0xsyr0/OSCP",
+        "stars": 3910,
+        "desc": "OSCP Cheat Sheet",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "Semperis-Community/ResetNightmare",
+        "url": "https://github.com/Semperis-Community/ResetNightmare",
+        "stars": 230,
+        "desc": "POC tool for ResetNightmare (CVE-2026-27912)",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "killvxk/gitweekly",
+        "url": "https://github.com/killvxk/gitweekly",
+        "stars": 145,
+        "desc": "收集各种有趣的github项目",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "mihat2/ResetNightmare-impacket",
+        "url": "https://github.com/mihat2/ResetNightmare-impacket",
+        "stars": 20,
+        "desc": "CVE-2026-27912 (ResetNightmare) — Linux/impacket port of Semperis Community's Invoke-ResetNightmare PoC",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "XedSama/ResetNightmare-Python",
+        "url": "https://github.com/XedSama/ResetNightmare-Python",
+        "stars": 14,
+        "desc": "Python exploit for ResetNightmare",
+        "updated": "2026-10-21"
+      }
+    ]
+  },
+  "CVE-2026-26128": {
+    "total": 29,
+    "repos": [
+      {
+        "full_name": "0xsyr0/OSCP",
+        "url": "https://github.com/0xsyr0/OSCP",
+        "stars": 3910,
+        "desc": "OSCP Cheat Sheet",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "jonaslejon/ad-autopwn",
+        "url": "https://github.com/jonaslejon/ad-autopwn",
+        "stars": 222,
+        "desc": "AD AutoPwn v4.13.0 — automated AD attack chain, zero-auth to Domain Admin. Discover/Kerberoast/AS-REP/AD CS ESC1-16/Shadow Creds/RBCD+KCD/Gh",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "killvxk/gitweekly",
+        "url": "https://github.com/killvxk/gitweekly",
+        "stars": 145,
+        "desc": "收集各种有趣的github项目",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "aas-n/reauthx",
+        "url": "https://github.com/aas-n/reauthx",
+        "stars": 87,
+        "desc": "krbrelayx fork that defeats enforced SMB signing on an SMB relay (opt-in --reauth-bypass).",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "jarnovandenbrink/CVE-2026-26128",
+        "url": "https://github.com/jarnovandenbrink/CVE-2026-26128",
+        "stars": 64,
+        "desc": "PoC for exploiting CVE-2026-26128.",
+        "updated": "2026-10-11"
+      }
+    ]
+  },
+  "CVE-2026-25177": {
+    "total": 11,
+    "repos": [
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      },
+      {
+        "full_name": "felixbillieres/pyKerberloss",
+        "url": "https://github.com/felixbillieres/pyKerberloss",
+        "stars": 5,
+        "desc": "",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "danaug23/detect_CVE-2026-25177",
+        "url": "https://github.com/danaug23/detect_CVE-2026-25177",
+        "stars": 4,
+        "desc": "Production-safe scanner that detects CVE-2026-25177 (AD SPN Unicode Collision) exploitation on Active Directory Domain Controllers. Read-onl",
+        "updated": "2026-09-11"
+      },
+      {
+        "full_name": "arxivsub/arXivSub_daily_arxiv",
+        "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "stars": 4,
+        "desc": "Daily arXiv AI summarization powered by arXivSub",
+        "updated": "2026-12-11"
+      },
+      {
+        "full_name": "ProjectZeroDays/Most_Critical_CVEs_2021-2026",
+        "url": "https://github.com/ProjectZeroDays/Most_Critical_CVEs_2021-2026",
+        "stars": 2,
+        "desc": "Critical CVEs For Android, iOS, macOS, Windows, Linux, IoT, Smart Cameras, Smart TVs, Commercial & Military Drones, SCADA, PLC, Industrial C",
+        "updated": "2026-12-16"
+      }
+    ]
+  },
+  "CVE-2026-24294": {
+    "total": 9,
+    "repos": [
+      {
+        "full_name": "jonaslejon/ad-autopwn",
+        "url": "https://github.com/jonaslejon/ad-autopwn",
+        "stars": 222,
+        "desc": "AD AutoPwn v4.13.0 — automated AD attack chain, zero-auth to Domain Admin. Discover/Kerberoast/AS-REP/AD CS ESC1-16/Shadow Creds/RBCD+KCD/Gh",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "killvxk/gitweekly",
+        "url": "https://github.com/killvxk/gitweekly",
+        "stars": 145,
+        "desc": "收集各种有趣的github项目",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "0xNDI/CVE-2026-24294",
+        "url": "https://github.com/0xNDI/CVE-2026-24294",
+        "stars": 64,
+        "desc": "CVE-2026-24294 PoC",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      },
+      {
+        "full_name": "netanelcyber/AdPentestAI-Python",
+        "url": "https://github.com/netanelcyber/AdPentestAI-Python",
+        "stars": 6,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-21249": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2026-20934": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-20927": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-20926": {
+    "total": 4,
+    "repos": [
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      },
+      {
+        "full_name": "raihan11234567-debug/dr-set",
+        "url": "https://github.com/raihan11234567-debug/dr-set",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-27"
+      },
+      {
+        "full_name": "gudimetlatejeshwar495-boop/Teje",
+        "url": "https://github.com/gudimetlatejeshwar495-boop/Teje",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-08-10"
+      },
+      {
+        "full_name": "badle51/FACEB00K.APK",
+        "url": "https://github.com/badle51/FACEB00K.APK",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-05-23"
+      }
+    ]
+  },
+  "CVE-2026-20921": {
+    "total": 7,
+    "repos": [
+      {
+        "full_name": "YuzeHao2023/daily-arxiv-ai4geo",
+        "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4geo",
+        "stars": 5,
+        "desc": "🎓Automatically Update AI4Geo Papers Daily using Github Actions",
+        "updated": "2026-11-09"
+      },
+      {
+        "full_name": "software-engineering-and-security/TypeConfusionStats",
+        "url": "https://github.com/software-engineering-and-security/TypeConfusionStats",
+        "stars": 0,
+        "desc": "Short study on the presence of type confusion vulnerabilities in the Java and Android runtimes",
+        "updated": "2026-04-30"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      },
+      {
+        "full_name": "raihan11234567-debug/dr-set",
+        "url": "https://github.com/raihan11234567-debug/dr-set",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-27"
+      }
+    ]
+  },
+  "CVE-2026-20919": {
+    "total": 6,
+    "repos": [
+      {
+        "full_name": "software-engineering-and-security/TypeConfusionStats",
+        "url": "https://github.com/software-engineering-and-security/TypeConfusionStats",
+        "stars": 0,
+        "desc": "Short study on the presence of type confusion vulnerabilities in the Java and Android runtimes",
+        "updated": "2026-04-30"
+      },
+      {
+        "full_name": "cyberdudebivash/CYBERDUDEBIVASH-SMB-DC-Zero-Day-Auditor",
+        "url": "https://github.com/cyberdudebivash/CYBERDUDEBIVASH-SMB-DC-Zero-Day-Auditor",
+        "stars": 0,
+        "desc": "CYBERDUDEBIVASH ENTERPRISE Tool to Audit  Domain Controllers for SMB signing enforcement, SMBv1, IPv6 exposure, legacy Kerberos RC4, and rel",
+        "updated": "2026-01-20"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      },
+      {
+        "full_name": "raihan11234567-debug/dr-set",
+        "url": "https://github.com/raihan11234567-debug/dr-set",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-27"
+      },
+      {
+        "full_name": "gudimetlatejeshwar495-boop/Teje",
+        "url": "https://github.com/gudimetlatejeshwar495-boop/Teje",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-08-10"
+      }
+    ]
+  },
+  "CVE-2026-20849": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "Xuchen-Li/cv-arxiv-daily",
+        "url": "https://github.com/Xuchen-Li/cv-arxiv-daily",
+        "stars": 48,
+        "desc": "Automatically update arXiv papers about SOT & VLT,  Multi-modal Learning, LLM and Video Understanding using Github Actions.",
+        "updated": "2026-11-09"
+      },
+      {
+        "full_name": "XuzhaoLi/ro-arxiv-daily",
+        "url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
+        "stars": 36,
+        "desc": "Automatically Update Arxiv Papers about Path Planning, LLM and Autonomous Driving using Github Actions since 2024.2.",
+        "updated": "2026-11-09"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2026-20848": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "DerekDLP/arxivpaper-daily",
+        "url": "https://github.com/DerekDLP/arxivpaper-daily",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-10-04"
+      },
+      {
+        "full_name": "byst4nder/starList",
+        "url": "https://github.com/byst4nder/starList",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-20833": {
+    "total": 26,
+    "repos": [
+      {
+        "full_name": "nomi-sec/PoC-in-GitHub",
+        "url": "https://github.com/nomi-sec/PoC-in-GitHub",
+        "stars": 8279,
+        "desc": "📡 PoC auto collect from GitHub. ⚠️ Be careful Malware.",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      },
+      {
+        "full_name": "BetaHydri/RC4-ADAssessment",
+        "url": "https://github.com/BetaHydri/RC4-ADAssessment",
+        "stars": 31,
+        "desc": "PowerShell toolkit for assessing DES/RC4 Kerberos encryption in Active Directory. Detects weak encryption across domain controllers, trusts,",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "AndrewAltimit/exploits",
+        "url": "https://github.com/AndrewAltimit/exploits",
+        "stars": 19,
+        "desc": "Security research and exploit development: vulnerability analysis, exploit chain implementation, post-exploitation tradecraft, and defensive",
+        "updated": "2026-11-26"
+      },
+      {
+        "full_name": "SysAdminDoc/Network_Security_Auditor",
+        "url": "https://github.com/SysAdminDoc/Network_Security_Auditor",
+        "stars": 11,
+        "desc": "Windows and Active Directory security audit tool with 69 checks mapped to 11 compliance frameworks and MITRE ATT&CK. Runs interactively or h",
+        "updated": "2026-11-28"
+      }
+    ]
+  },
+  "CVE-2026-20812": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "YuzeHao2023/daily-arxiv-ai4geo",
+        "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4geo",
+        "stars": 5,
+        "desc": "🎓Automatically Update AI4Geo Papers Daily using Github Actions",
+        "updated": "2026-11-09"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-59284": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "lytnc/CVE-2025-59284-PoC",
+        "url": "https://github.com/lytnc/CVE-2025-59284-PoC",
+        "stars": 5,
+        "desc": "Proof of concept for CVE-2025-59284 libarchive exploit",
+        "updated": "2026-03-21"
+      }
+    ]
+  },
+  "CVE-2025-59258": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-58726": {
+    "total": 6,
+    "repos": [
+      {
+        "full_name": "0rangec3t/Black-cat",
+        "url": "https://github.com/0rangec3t/Black-cat",
+        "stars": 343,
+        "desc": "Claude Code RedTeam Skill — Hypothesis-Driven Cognitive Architecture。一个假设-证据驱动的红队skill",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "jonaslejon/ad-autopwn",
+        "url": "https://github.com/jonaslejon/ad-autopwn",
+        "stars": 222,
+        "desc": "AD AutoPwn v4.13.0 — automated AD attack chain, zero-auth to Domain Admin. Discover/Kerberoast/AS-REP/AD CS ESC1-16/Shadow Creds/RBCD+KCD/Gh",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      },
+      {
+        "full_name": "0xNDI/cvedetect",
+        "url": "https://github.com/0xNDI/cvedetect",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-10-29"
+      },
+      {
+        "full_name": "skrypnikau/azure-corporation-template",
+        "url": "https://github.com/skrypnikau/azure-corporation-template",
+        "stars": 0,
+        "desc": "Azure security baseline for small corporate environments. Designed to deploy, segment, restrict, monitor, then break your own design.",
+        "updated": "2026-07-05"
+      }
+    ]
+  },
+  "CVE-2025-54918": {
+    "total": 10,
+    "repos": [
+      {
+        "full_name": "depthsecurity/RelayKing-Depth",
+        "url": "https://github.com/depthsecurity/RelayKing-Depth",
+        "stars": 365,
+        "desc": "Dominate the domain. Relay to royalty.",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "decoder-it/printerbugnew",
+        "url": "https://github.com/decoder-it/printerbugnew",
+        "stars": 234,
+        "desc": "The  DCERPC only printerbug.py version",
+        "updated": "2026-11-19"
+      },
+      {
+        "full_name": "Wh0am123/CVE-2025-54918-POC",
+        "url": "https://github.com/Wh0am123/CVE-2025-54918-POC",
+        "stars": 65,
+        "desc": "POC for CVE-2025-54918 and a technical demonstration.",
+        "updated": "2026-11-24"
+      },
+      {
+        "full_name": "tint-us/tenvul",
+        "url": "https://github.com/tint-us/tenvul",
+        "stars": 14,
+        "desc": "A web-based CVE host lookup tool built for Tenable Security Center API. Query affected hosts by CVE ID with paginated results and CSV export",
+        "updated": "2026-09-07"
+      },
+      {
+        "full_name": "netanelcyber/AdPentestAI-Python",
+        "url": "https://github.com/netanelcyber/AdPentestAI-Python",
+        "stars": 6,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2025-54101": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-53779": {
+    "total": 29,
+    "repos": [
+      {
+        "full_name": "JoasASantos/Awesome-Red-Team-Operations",
+        "url": "https://github.com/JoasASantos/Awesome-Red-Team-Operations",
+        "stars": 1841,
+        "desc": "",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "SagarBiswas-MultiHAT/penetration-testing-roadmap",
+        "url": "https://github.com/SagarBiswas-MultiHAT/penetration-testing-roadmap",
+        "stars": 151,
+        "desc": "Zero-to-Elite 2027 Penetration Testing Roadmap with 7 gated core phases (~1,150h) and 5 specialization tracks covering Web/API (OWASP 2025),",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "cybrly/badsuccessor",
+        "url": "https://github.com/cybrly/badsuccessor",
+        "stars": 123,
+        "desc": "",
+        "updated": "2026-11-18"
+      },
+      {
+        "full_name": "lupingQAQ/impacket-programming-manual",
+        "url": "https://github.com/lupingQAQ/impacket-programming-manual",
+        "stars": 115,
+        "desc": "impacket programming manual and tutorial — write your own AD PoC with Kerberos/RPC/DCOM/WMI source-level guides (中英双语+PDF)",
+        "updated": "2026-11-29"
+      },
+      {
+        "full_name": "b5null/Invoke-BadSuccessor.ps1",
+        "url": "https://github.com/b5null/Invoke-BadSuccessor.ps1",
+        "stars": 46,
+        "desc": "PowerShell Script to automatically abuse the BadSuccessor vulnerability (CVE-2025-53779)",
+        "updated": "2026-12-14"
+      }
+    ]
+  },
+  "CVE-2025-53778": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "mrk336/From-Foothold-to-Domain-Admin-Weaponizing-CVE-2025-54918-in-Real-World-DevOps",
+        "url": "https://github.com/mrk336/From-Foothold-to-Domain-Admin-Weaponizing-CVE-2025-54918-in-Real-World-DevOps",
+        "stars": 5,
+        "desc": "Simulated exploitation and mitigation of CVE-2025-54918 (Windows NTLM flaw). Includes detection scripts, Ansible patching, and CI/CD hardeni",
+        "updated": "2026-10-19"
+      }
+    ]
+  },
+  "CVE-2025-48802": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-47978": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-32718": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-29968": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "Mr-xn/Penetration_Testing_POC",
+        "url": "https://github.com/Mr-xn/Penetration_Testing_POC",
+        "stars": 7613,
+        "desc": "渗透测试有关的POC、EXP、脚本、提权、小工具等---About penetration-testing python-script poc getshell csrf xss cms php-getshell domainmod-xss csrf-webshell cobub",
+        "updated": "2026-12-17"
+      }
+    ]
+  },
+  "CVE-2025-29956": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "sangam14/my-awesome-stars",
+        "url": "https://github.com/sangam14/my-awesome-stars",
+        "stars": 1,
+        "desc": "my personal gitstars ",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2025-29810": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "plzheheplztrying/cve_monitor",
+        "url": "https://github.com/plzheheplztrying/cve_monitor",
+        "stars": 1,
+        "desc": "",
+        "updated": "2026-11-05"
+      },
+      {
+        "full_name": "aleongx/CVE-2025-29810-check",
+        "url": "https://github.com/aleongx/CVE-2025-29810-check",
+        "stars": 0,
+        "desc": "Para verificar si tu entorno podría ser vulnerable al CVE-2025-29810, necesitamos hacer algunas comprobaciones básicas, como:  Versión del s",
+        "updated": "2025-04-09"
+      },
+      {
+        "full_name": "Oppenheim3r/APTEmulationLab",
+        "url": "https://github.com/Oppenheim3r/APTEmulationLab",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-07-20"
+      }
+    ]
+  },
+  "CVE-2025-29809": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "lgturatti/techdrops",
+        "url": "https://github.com/lgturatti/techdrops",
+        "stars": 0,
+        "desc": "News about technology and digital stuff",
+        "updated": "2026-11-04"
+      }
+    ]
+  },
+  "CVE-2025-27740": {
+    "total": 4,
+    "repos": [
+      {
+        "full_name": "0xMarcio/pocindex",
+        "url": "https://github.com/0xMarcio/pocindex",
+        "stars": 1628,
+        "desc": "Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context.",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "sderosiaux/every-single-day-i-tldr",
+        "url": "https://github.com/sderosiaux/every-single-day-i-tldr",
+        "stars": 329,
+        "desc": "A daily digest of the articles or videos I've found interesting, that I want to share with you.",
+        "updated": "2026-11-19"
+      },
+      {
+        "full_name": "Karthikdude/Advanced-XSS",
+        "url": "https://github.com/Karthikdude/Advanced-XSS",
+        "stars": 26,
+        "desc": "Advanced XSS covers techniques to bypass modern web security measures like blacklists, filters, and Content Security Policy (CSP). It focuse",
+        "updated": "2026-12-08"
+      },
+      {
+        "full_name": "Dannners/CVE-2025-27740_POC",
+        "url": "https://github.com/Dannners/CVE-2025-27740_POC",
+        "stars": 15,
+        "desc": "CVE-2025-27740 — AD CS Subject Key Identifier Injection",
+        "updated": "2026-12-17"
+      }
+    ]
+  },
+  "CVE-2025-26647": {
+    "total": 6,
+    "repos": [
+      {
+        "full_name": "DarienRahl/AD_MNG",
+        "url": "https://github.com/DarienRahl/AD_MNG",
+        "stars": 21,
+        "desc": "Fast, modern open source replacement for Active Directory Users and Computers (dsa.msc): live LDAP, bulk editing with preview and rollback, ",
+        "updated": "2026-11-22"
+      },
+      {
+        "full_name": "DonTrebor1/LAZARUS",
+        "url": "https://github.com/DonTrebor1/LAZARUS",
+        "stars": 7,
+        "desc": "AD Attack Chain Automation",
+        "updated": "2026-07-31"
+      },
+      {
+        "full_name": "aollivierre/WindowsHello",
+        "url": "https://github.com/aollivierre/WindowsHello",
+        "stars": 2,
+        "desc": "PS Scripts for Windows Hello (and WHfB)",
+        "updated": "2026-05-26"
+      },
+      {
+        "full_name": "plzheheplztrying/cve_monitor",
+        "url": "https://github.com/plzheheplztrying/cve_monitor",
+        "stars": 1,
+        "desc": "",
+        "updated": "2026-11-05"
+      },
+      {
+        "full_name": "AxSysIT/teleport-pkinit-ecdsa-fix",
+        "url": "https://github.com/AxSysIT/teleport-pkinit-ecdsa-fix",
+        "stars": 0,
+        "desc": "Root cause & fix: Teleport Windows Desktop Access failing with \"Insufficient system resources\" at logon — ECDSA CA (balanced-v1) rejected by",
+        "updated": "2026-08-04"
+      }
+    ]
+  },
+  "CVE-2025-21351": {
+    "total": 6,
+    "repos": [
+      {
+        "full_name": "Threekiii/Awesome-POC",
+        "url": "https://github.com/Threekiii/Awesome-POC",
+        "stars": 5279,
+        "desc": "一个漏洞 PoC 知识库。A knowledge base for vulnerability PoCs(Proof of Concept),  with 1k+ vulnerabilities.",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "tabby-sec/tabby",
+        "url": "https://github.com/tabby-sec/tabby",
+        "stars": 1659,
+        "desc": "A CAT called tabby ( Code Analysis Tool )",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "vintagesucks/awesome-stars",
+        "url": "https://github.com/vintagesucks/awesome-stars",
+        "stars": 12,
+        "desc": ":star: A curated list of my GitHub stars",
+        "updated": "2025-01-16"
+      },
+      {
+        "full_name": "lamaper/BITs2Lib",
+        "url": "https://github.com/lamaper/BITs2Lib",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "SundayC666/mergeworthy",
+        "url": "https://github.com/SundayC666/mergeworthy",
+        "stars": 0,
+        "desc": "Measures whether AI-generated security patches fix real CVEs without breaking tests, and gates merges on that evidence",
+        "updated": "2026-10-29"
+      }
+    ]
+  },
+  "CVE-2025-21350": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "spockz/maven-dependency-elider",
+        "url": "https://github.com/spockz/maven-dependency-elider",
+        "stars": 0,
+        "desc": "Dynamically and automatically drop unused dependencies based on runtime usage",
+        "updated": "2026-11-05"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-21299": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "daniellowrie/ActiveDirectory-Pentest-Resources",
+        "url": "https://github.com/daniellowrie/ActiveDirectory-Pentest-Resources",
+        "stars": 136,
+        "desc": "List of tools and resources for pentesting Microsoft Active Directory",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-21293": {
+    "total": 7,
+    "repos": [
+      {
+        "full_name": "Zeyad-Azima/Offensive-Resources",
+        "url": "https://github.com/Zeyad-Azima/Offensive-Resources",
+        "stars": 1190,
+        "desc": "A Huge Learning Resources with Labs For Offensive Security Players",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "ahmedumarehman/CVE-2025-21293",
+        "url": "https://github.com/ahmedumarehman/CVE-2025-21293",
+        "stars": 2,
+        "desc": "CVE-2025-21293 is an elevation of privilege vulnerability in Active Directory Domain Services. It allows \"Network Configuration Operators\" t",
+        "updated": "2026-03-26"
+      },
+      {
+        "full_name": "plzheheplztrying/cve_monitor",
+        "url": "https://github.com/plzheheplztrying/cve_monitor",
+        "stars": 1,
+        "desc": "",
+        "updated": "2026-11-05"
+      },
+      {
+        "full_name": "Oppenheim3r/APTEmulationLab",
+        "url": "https://github.com/Oppenheim3r/APTEmulationLab",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-07-20"
+      },
+      {
+        "full_name": "DerekDLP/arxivpaper-daily",
+        "url": "https://github.com/DerekDLP/arxivpaper-daily",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-10-04"
+      }
+    ]
+  },
+  "CVE-2025-21242": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-21218": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-21217": {
+    "total": 7,
+    "repos": [
+      {
+        "full_name": "mooyoul/awesome-stars",
+        "url": "https://github.com/mooyoul/awesome-stars",
+        "stars": 22,
+        "desc": "A curated list of my GitHub stars",
+        "updated": "2026-11-12"
+      },
+      {
+        "full_name": "hugefiver/mystars",
+        "url": "https://github.com/hugefiver/mystars",
+        "stars": 16,
+        "desc": "",
+        "updated": "2026-11-11"
+      },
+      {
+        "full_name": "svg153/awesome-stars",
+        "url": "https://github.com/svg153/awesome-stars",
+        "stars": 12,
+        "desc": "",
+        "updated": "2026-11-25"
+      },
+      {
+        "full_name": "XyrL02/Armagedon",
+        "url": "https://github.com/XyrL02/Armagedon",
+        "stars": 3,
+        "desc": "Advanced Windows Exploitation Framework",
+        "updated": "2026-08-02"
+      },
+      {
+        "full_name": "oogasawa/Utility-security",
+        "url": "https://github.com/oogasawa/Utility-security",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-09"
+      }
+    ]
+  },
+  "CVE-2026-70240": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-121680": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-97788": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-96325": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "resume-rei/black-october-security-checklist-2026",
+        "url": "https://github.com/resume-rei/black-october-security-checklist-2026",
+        "stars": 0,
+        "desc": "2026年10月のセキュリティ要対応項目と一次資料リンクの調査記録",
+        "updated": "2026-10-22"
+      }
+    ]
+  },
+  "CVE-2026-96222": {
+    "total": 4,
+    "repos": [
+      {
+        "full_name": "zulloper/cve-poc",
+        "url": "https://github.com/zulloper/cve-poc",
+        "stars": 27,
+        "desc": "CVE POC repo 자동 수집기",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "rickygzz/FreeDotnetPOI",
+        "url": "https://github.com/rickygzz/FreeDotnetPOI",
+        "stars": 4,
+        "desc": "",
+        "updated": "2026-11-26"
+      },
+      {
+        "full_name": "hashgraph-online/cve-2026-96222-ad-fs-certificate-trust",
+        "url": "https://github.com/hashgraph-online/cve-2026-96222-ad-fs-certificate-trust",
+        "stars": 0,
+        "desc": "CVE-2026-96222 Microsoft AD FS improper certificate validation: exposure check, fix (October 2026 or later), review related .NET updates and",
+        "updated": "2026-12-11"
+      },
+      {
+        "full_name": "libre-devops/container-images",
+        "url": "https://github.com/libre-devops/container-images",
+        "stars": 0,
+        "desc": "🐳 Thin, hardened, version-pinned container images for CI and tooling: Python, Azure CLI, Terraform and PowerShell, for amd64 and arm64, on G",
+        "updated": "2026-11-14"
+      }
+    ]
+  },
+  "CVE-2026-85324": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-85321": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "mario206/UnityReleaseNotes-latest",
+        "url": "https://github.com/mario206/UnityReleaseNotes-latest",
+        "stars": 10,
+        "desc": "",
+        "updated": "2026-11-26"
+      }
+    ]
+  },
+  "CVE-2026-85319": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83789": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "happy-bear-x/t618-unlock-root-guide",
+        "url": "https://github.com/happy-bear-x/t618-unlock-root-guide",
+        "stars": 1,
+        "desc": "GOFLY 红鲨 6P（UNISOC T618 / ums512）BL 解锁 + Root 全记录",
+        "updated": "2026-10-23"
+      }
+    ]
+  },
+  "CVE-2026-83674": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83647": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83645": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-83511": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70229": {
+    "total": 7,
+    "repos": [
+      {
+        "full_name": "zyn3rgy/RelayInformer",
+        "url": "https://github.com/zyn3rgy/RelayInformer",
+        "stars": 211,
+        "desc": "Python and BOF utilites to the determine EPA enforcement levels of popular NTLM relay targets from the offensive perspective",
+        "updated": "2026-11-20"
+      },
+      {
+        "full_name": "zulloper/cve-poc",
+        "url": "https://github.com/zulloper/cve-poc",
+        "stars": 27,
+        "desc": "CVE POC repo 자동 수집기",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "oOSH4rpZOo/CVE-2026-70229",
+        "url": "https://github.com/oOSH4rpZOo/CVE-2026-70229",
+        "stars": 11,
+        "desc": "Full autonomous PoC for RBCD or Shadow Credentials LDAP bypass of the signature requirement (CVE-2026-70229).",
+        "updated": "2026-12-09"
+      },
+      {
+        "full_name": "Coff0xc/cofflab",
+        "url": "https://github.com/Coff0xc/cofflab",
+        "stars": 7,
+        "desc": "Curated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entri",
+        "updated": "2026-12-07"
+      },
+      {
+        "full_name": "CypherHippie/KerbForge",
+        "url": "https://github.com/CypherHippie/KerbForge",
+        "stars": 0,
+        "desc": "modular, read-only Active Directory security assessment and telemetry-triage framework for authorized labs and engagements. Inspired by CVE-",
+        "updated": "2026-12-14"
+      }
+    ]
+  },
+  "CVE-2026-70133": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-70005": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69982": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-103576": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-72978": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-72949": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-72936": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "mario206/UnityReleaseNotes-latest",
+        "url": "https://github.com/mario206/UnityReleaseNotes-latest",
+        "stars": 10,
+        "desc": "",
+        "updated": "2026-11-26"
+      }
+    ]
+  },
+  "CVE-2026-69809": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69760": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69744": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69546": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69524": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-69428": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-65794": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62795": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62785": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-62782": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-49179": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "overgrowncarrot1/CVE-2026-49179-Active-Directory-WriteSPNScript-Command-Injection",
+        "url": "https://github.com/overgrowncarrot1/CVE-2026-49179-Active-Directory-WriteSPNScript-Command-Injection",
+        "stars": 15,
+        "desc": "CVE-2026-49179: Active Directory WriteSPNScript Command Injection",
+        "updated": "2026-11-28"
+      },
+      {
+        "full_name": "omar-datadog/getIncidents",
+        "url": "https://github.com/omar-datadog/getIncidents",
+        "stars": 0,
+        "desc": "Datadog Incident Analyzer - Fetch and analyze SEV-1/2/3 incidents from Datadog with comprehensive reporting",
+        "updated": "2026-02-23"
+      }
+    ]
+  },
+  "CVE-2026-57089": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-54983": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-54119": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "marly10/oss-issue-tracker",
+        "url": "https://github.com/marly10/oss-issue-tracker",
+        "stars": 1,
+        "desc": "Dynamic contribution radar: scans my GitHub forks, pulls open issues from each upstream, and scores them by approachability. Refreshed weekl",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-50695": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50647": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50424": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50411": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50368": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50355": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50324": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-50304": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "sixteen250/BlackHat_ASIA2026_Sessions",
+        "url": "https://github.com/sixteen250/BlackHat_ASIA2026_Sessions",
+        "stars": 2,
+        "desc": "Black Hat ASIA 2026 Sessions With Public PDF",
+        "updated": "2026-06-09"
+      },
+      {
+        "full_name": "shooter2062424/Knowledge",
+        "url": "https://github.com/shooter2062424/Knowledge",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2026-49164": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "jaschadub/compromised-packages-check",
+        "url": "https://github.com/jaschadub/compromised-packages-check",
+        "stars": 1,
+        "desc": "Scan a repository for known-malicious npm, cratres, and PyPI package versions from recent supply-chain compromises (Mini Shai-Hulud, TanStac",
+        "updated": "2026-11-23"
+      }
+    ]
+  },
+  "CVE-2026-50508": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-24297": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "amanbolat/awesome-rust-with-stars",
+        "url": "https://github.com/amanbolat/awesome-rust-with-stars",
+        "stars": 14,
+        "desc": "List of awesome rust projects with stars",
+        "updated": "2026-12-10"
+      },
+      {
+        "full_name": "jessiedong01/cvss-cwe-prediction",
+        "url": "https://github.com/jessiedong01/cvss-cwe-prediction",
+        "stars": 0,
+        "desc": "Predicting CVSS and CWE from CVE descriptions with fine-tuned small language models",
+        "updated": "2026-10-20"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2026-21243": {
+    "total": 3,
+    "repos": [
+      {
+        "full_name": "Chocapikk/Windfall",
+        "url": "https://github.com/Chocapikk/Windfall",
+        "stars": 18,
+        "desc": "Windfall - Unauthenticated RCE exploit chain for Windmill & Nextcloud Flow (CVE-2026-29059). Path traversal + credential leak + PostgreSQL h",
+        "updated": "2026-07-24"
+      },
+      {
+        "full_name": "MSPbotsAIFramework/sentinelone-mcp",
+        "url": "https://github.com/MSPbotsAIFramework/sentinelone-mcp",
+        "stars": 0,
+        "desc": "MCP server for SentinelOne, built on the official purple-mcp tool library (read-only)",
+        "updated": "2026-10-30"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2026-20925": {
+    "total": 5,
+    "repos": [
+      {
+        "full_name": "freyesperales/dev-experiments-365",
+        "url": "https://github.com/freyesperales/dev-experiments-365",
+        "stars": 1,
+        "desc": "Daily Security Lab: free, defensive security tools for small businesses, one per weekday (email auth, WordPress/Shopify, headers, AI agents,",
+        "updated": "2026-11-12"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      },
+      {
+        "full_name": "raihan11234567-debug/dr-set",
+        "url": "https://github.com/raihan11234567-debug/dr-set",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-27"
+      },
+      {
+        "full_name": "gudimetlatejeshwar495-boop/Teje",
+        "url": "https://github.com/gudimetlatejeshwar495-boop/Teje",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-08-10"
+      },
+      {
+        "full_name": "badle51/FACEB00K.APK",
+        "url": "https://github.com/badle51/FACEB00K.APK",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-05-23"
+      }
+    ]
+  },
+  "CVE-2026-20872": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "shadowdestroyer/temp_log",
+        "url": "https://github.com/shadowdestroyer/temp_log",
+        "stars": 0,
+        "desc": "",
+        "updated": "2024-10-18"
+      },
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-60704": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-59280": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "XIAOXUsop/amlagent",
+        "url": "https://github.com/XIAOXUsop/amlagent",
+        "stars": 2,
+        "desc": "商业银行智能反洗钱尽调 Agent 平台 | Java 21 + Spring Boot 3 + LangChain4j + RAG + 可靠任务队列 + 分层评测",
+        "updated": "2026-10-16"
+      }
+    ]
+  },
+  "CVE-2025-50169": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SkyZeroZx/corner-shop",
+        "url": "https://github.com/SkyZeroZx/corner-shop",
+        "stars": 62,
+        "desc": "Angular 22 SSR + NestJS demo: the trust boundaries of Angular HTTP ",
+        "updated": "2026-12-03"
+      }
+    ]
+  },
+  "CVE-2025-49716": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SafeBreach-Labs/Win-DoS",
+        "url": "https://github.com/SafeBreach-Labs/Win-DoS",
+        "stars": 35,
+        "desc": "A set of tools and exploits to cause DoS for remote Windows Server & Windows 11 machines",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2025-33070": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "gael-legoff/knot-resolver-gael",
+        "url": "https://github.com/gael-legoff/knot-resolver-gael",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-10-30"
+      },
+      {
+        "full_name": "Techies-T/EmployeeAgent-Core",
+        "url": "https://github.com/Techies-T/EmployeeAgent-Core",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2025-29954": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "DarkFunct/TK-CVE-Repo",
+        "url": "https://github.com/DarkFunct/TK-CVE-Repo",
+        "stars": 50,
+        "desc": "TK-CVE-Repo",
+        "updated": "2026-10-26"
+      }
+    ]
+  },
+  "CVE-2025-27479": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "cometkim/awesome-list",
+        "url": "https://github.com/cometkim/awesome-list",
+        "stars": 22,
+        "desc": "My personal awesome list based on GitHub stars",
+        "updated": "2025-12-22"
+      },
+      {
+        "full_name": "alan-eth/eth-p2p-version-milestones",
+        "url": "https://github.com/alan-eth/eth-p2p-version-milestones",
+        "stars": 0,
+        "desc": "",
+        "updated": "2025-06-27"
+      }
+    ]
+  },
+  "CVE-2025-27469": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-26673": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SafeBreach-Labs/Win-DoS",
+        "url": "https://github.com/SafeBreach-Labs/Win-DoS",
+        "stars": 35,
+        "desc": "A set of tools and exploits to cause DoS for remote Windows Server & Windows 11 machines",
+        "updated": "2026-11-12"
+      }
+    ]
+  },
+  "CVE-2025-26670": {
+    "total": 2,
+    "repos": [
+      {
+        "full_name": "cclank/Hermes-Wiki",
+        "url": "https://github.com/cclank/Hermes-Wiki",
+        "stars": 663,
+        "desc": "Hermes agent + LLM Wiki + 源代码 完成 Hermes agent  wiki ",
+        "updated": "2026-12-14"
+      },
+      {
+        "full_name": "jdip1007/Hermes-Playground",
+        "url": "https://github.com/jdip1007/Hermes-Playground",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-09-08"
+      }
+    ]
+  },
+  "CVE-2025-26663": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2025-24996": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "SAWoW-ZA/wotlk-full-changelog",
+        "url": "https://github.com/SAWoW-ZA/wotlk-full-changelog",
+        "stars": 0,
+        "desc": "Full Changelog",
+        "updated": "2026-05-18"
+      }
+    ]
+  },
+  "CVE-2025-21311": {
+    "total": 12,
+    "repos": [
+      {
+        "full_name": "Threekiii/Awesome-POC",
+        "url": "https://github.com/Threekiii/Awesome-POC",
+        "stars": 5279,
+        "desc": "一个漏洞 PoC 知识库。A knowledge base for vulnerability PoCs(Proof of Concept),  with 1k+ vulnerabilities.",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "Ostorlab/KEV",
+        "url": "https://github.com/Ostorlab/KEV",
+        "stars": 628,
+        "desc": "Ostorlab KEV: One-command to detect most remotely known exploitable vulnerabilities. Sourced from CISA KEV, Google's Tsunami, Ostorlab's Ast",
+        "updated": "2026-12-12"
+      },
+      {
+        "full_name": "Ostorlab/agent_asteroid",
+        "url": "https://github.com/Ostorlab/agent_asteroid",
+        "stars": 39,
+        "desc": "Agent responsible for detecting remote vulnerabilities, a robust scanner.",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "hiifong/starList",
+        "url": "https://github.com/hiifong/starList",
+        "stars": 19,
+        "desc": "Export your star's repository list",
+        "updated": "2026-11-25"
+      },
+      {
+        "full_name": "J1ezds/Vulnerability-Wiki-page",
+        "url": "https://github.com/J1ezds/Vulnerability-Wiki-page",
+        "stars": 15,
+        "desc": "这是一个每天同步Vulnerability-Wiki中docs-base中内容的项目",
+        "updated": "2026-09-08"
+      }
+    ]
+  },
+  "CVE-2026-85844": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-119958": {
+    "total": 9,
+    "repos": [
+      {
+        "full_name": "Mr-xn/Penetration_Testing_POC",
+        "url": "https://github.com/Mr-xn/Penetration_Testing_POC",
+        "stars": 7613,
+        "desc": "渗透测试有关的POC、EXP、脚本、提权、小工具等---About penetration-testing python-script poc getshell csrf xss cms php-getshell domainmod-xss csrf-webshell cobub",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "zulloper/cve-poc",
+        "url": "https://github.com/zulloper/cve-poc",
+        "stars": 27,
+        "desc": "CVE POC repo 자동 수집기",
+        "updated": "2026-11-17"
+      },
+      {
+        "full_name": "Coff0xc/cofflab",
+        "url": "https://github.com/Coff0xc/cofflab",
+        "stars": 7,
+        "desc": "Curated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entri",
+        "updated": "2026-12-07"
+      },
+      {
+        "full_name": "googlesky/CVE-2026-119958",
+        "url": "https://github.com/googlesky/CVE-2026-119958",
+        "stars": 6,
+        "desc": "Containerised proof of concept for CVE-2026-119958, the Windows LDAP remote code execution vulnerability of the November 2026 Microsoft secu",
+        "updated": "2026-12-16"
+      },
+      {
+        "full_name": "PedrosoRo/vulnerability-intel-weekly",
+        "url": "https://github.com/PedrosoRo/vulnerability-intel-weekly",
+        "stars": 1,
+        "desc": "Este repositório reúne análises semanais de vulnerabilidades críticas ",
+        "updated": "2026-07-02"
+      }
+    ]
+  },
+  "CVE-2026-96252": {
+    "total": 0,
+    "repos": []
+  },
+  "CVE-2026-72982": {
+    "total": 1,
+    "repos": [
+      {
+        "full_name": "vitagruh/redscope_pentest_ui",
+        "url": "https://github.com/vitagruh/redscope_pentest_ui",
+        "stars": 0,
+        "desc": "Веб-платформа для учёта и сопровождения проектов тестирования на проникновение",
+        "updated": "2026-11-19"
+      }
+    ]
+  },
+  "CVE-2026-41089": {
+    "total": 27,
+    "repos": [
+      {
+        "full_name": "GhostTroops/TOP",
+        "url": "https://github.com/GhostTroops/TOP",
+        "stars": 734,
+        "desc": "TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things",
+        "updated": "2026-12-08"
+      },
+      {
+        "full_name": "0xABCD01/CVE-2026-41089",
+        "url": "https://github.com/0xABCD01/CVE-2026-41089",
+        "stars": 236,
+        "desc": "Netlogon and CLDAP vulnerability research with a proof of concept.",
+        "updated": "2026-11-24"
+      },
+      {
+        "full_name": "Threekiii/CVE",
+        "url": "https://github.com/Threekiii/CVE",
+        "stars": 180,
+        "desc": "一个 CVE 漏洞预警知识库，无 exp/poc，部分包含修复方案。A knowledge base of CVE security vulnerability, no PoCs/exploits.",
+        "updated": "2026-12-06"
+      },
+      {
+        "full_name": "killvxk/gitweekly",
+        "url": "https://github.com/killvxk/gitweekly",
+        "stars": 145,
+        "desc": "收集各种有趣的github项目",
+        "updated": "2026-12-13"
+      },
+      {
+        "full_name": "ADScanPro/CVE-2026-41089-LongLogon",
+        "url": "https://github.com/ADScanPro/CVE-2026-41089-LongLogon",
+        "stars": 17,
+        "desc": "CVE-2026-41089 checker: unauthenticated, non-destructive detection for the Netlogon CLDAP stack buffer overflow (CVSS 9.8). Reports whether ",
+        "updated": "2026-12-08"
+      }
+    ]
+  },
+  "CVE-2026-56155": {
+    "total": 4,
+    "repos": [
+      {
+        "full_name": "Karmanya03/Overthrone",
+        "url": "https://github.com/Karmanya03/Overthrone",
+        "stars": 34,
+        "desc": "**(WIP)** Overthrone - The First All-Rust Active Directory exploitation framework. A single static binary that takes you from network access",
+        "updated": "2026-12-08"
+      },
+      {
+        "full_name": "barmi/cve-patch-auditor",
+        "url": "https://github.com/barmi/cve-patch-auditor",
+        "stars": 2,
+        "desc": "Audit CVE impact, patch status, remediation progress, and verification results across systems.",
+        "updated": "2026-11-06"
+      },
+      {
+        "full_name": "srkyn/kev-prioritization-notes",
+        "url": "https://github.com/srkyn/kev-prioritization-notes",
+        "stars": 1,
+        "desc": "Public CISA KEV triage exercise with a documented prioritization method, 14-row sample, defender actions, and rebuild scripts.",
+        "updated": "2026-11-27"
+      },
+      {
+        "full_name": "EmmanuelTsouris/ms-patch-tuesday-fetcher",
+        "url": "https://github.com/EmmanuelTsouris/ms-patch-tuesday-fetcher",
+        "stars": 0,
+        "desc": "",
+        "updated": "2026-10-21"
+      }
+    ]
+  },
+  "CVE-2025-33073": {
+    "total": 101,
+    "repos": [
+      {
+        "full_name": "0xMarcio/pocindex",
+        "url": "https://github.com/0xMarcio/pocindex",
+        "stars": 1628,
+        "desc": "Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context.",
+        "updated": "2026-12-18"
+      },
+      {
+        "full_name": "GhostTroops/TOP",
+        "url": "https://github.com/GhostTroops/TOP",
+        "stars": 734,
+        "desc": "TOP All bugbounty pentesting CVE-2023- POC Exp  RCE example payload  Things",
+        "updated": "2026-12-08"
+      },
+      {
+        "full_name": "mverschu/CVE-2025-33073",
+        "url": "https://github.com/mverschu/CVE-2025-33073",
+        "stars": 723,
+        "desc": "PoC Exploit for the NTLM reflection SMB flaw.",
+        "updated": "2026-12-14"
+      },
+      {
+        "full_name": "depthsecurity/RelayKing-Depth",
+        "url": "https://github.com/depthsecurity/RelayKing-Depth",
+        "stars": 365,
+        "desc": "Dominate the domain. Relay to royalty.",
+        "updated": "2026-12-15"
+      },
+      {
+        "full_name": "JFR-C/Windows-Penetration-Testing",
+        "url": "https://github.com/JFR-C/Windows-Penetration-Testing",
+        "stars": 332,
+        "desc": "Technical notes, AD pentest methodology, list of tools, scripts and Windows commands that are useful for internal penetration tests and assu",
+        "updated": "2026-12-06"
+      }
+    ]
+  },
+  "CVE-2025-24054": {
+    "total": 43,
+    "repos": [
+      {
+        "full_name": "0x6rss/CVE-2025-24071_PoC",
+        "url": "https://github.com/0x6rss/CVE-2025-24071_PoC",
+        "stars": 418,
+        "desc": "CVE-2025-24071: NTLM Hash Leak via RAR/ZIP Extraction and .library-ms File",
+        "updated": "2026-12-17"
+      },
+      {
+        "full_name": "leonov-av/vulristics",
+        "url": "https://github.com/leonov-av/vulristics",
+        "stars": 129,
+        "desc": "Extensible framework for analyzing publicly available information about vulnerabilities",
+        "updated": "2026-07-14"
+      },
+      {
+        "full_name": "rubenformation/CVE-2025-50154",
+        "url": "https://github.com/rubenformation/CVE-2025-50154",
+        "stars": 56,
+        "desc": "POCs for CVE-2025-50154 and CVE-2025-59214, zero day vulnerabilities on windows file explorer disclosing NTLMv2-SSP without user interaction",
+        "updated": "2026-11-18"
+      },
+      {
+        "full_name": "tylzars/awesome-vrre-writeups",
+        "url": "https://github.com/tylzars/awesome-vrre-writeups",
+        "stars": 37,
+        "desc": "A collection of Vulnerability Research and Reverse Engineering writeups.",
+        "updated": "2026-11-18"
+      },
+      {
+        "full_name": "Karmanya03/Overthrone",
+        "url": "https://github.com/Karmanya03/Overthrone",
+        "stars": 34,
+        "desc": "**(WIP)** Overthrone - The First All-Rust Active Directory exploitation framework. A single static binary that takes you from network access",
+        "updated": "2026-12-08"
+      }
+    ]
+  }
+}
