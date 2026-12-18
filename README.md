@@ -13,6 +13,7 @@
 - `docs/RECON.md` — как собрать информацию о домене/DC и проверить патч-левел.
 - `data/ad_cves_2025_2026.json` — машиночитаемый каталог (CVSS, CWE, вектор, ссылки, PoC).
 - `scripts/ad_inventory.ps1` — инвентаризация Windows/AD хоста (сборка, hotfix, роли).
+- `lab/` — лёгкая AD-совместимая лаба в Docker (Samba AD DC + attacker) для отработки разведки/инструментов; **не** воспроизводит Microsoft CVE (см. `lab/README.md`).
 - `scripts/build_docs.py` — генератор документации.
 
 ## Про «протестировано» — важно

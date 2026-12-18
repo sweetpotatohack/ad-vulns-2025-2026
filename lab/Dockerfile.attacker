@@ -1,0 +1,12 @@
+FROM debian:12-slim
+ENV DEBIAN_FRONTEND=noninteractive
+RUN echo "krb5-config krb5-config/default_realm string CORP.LOCAL" | debconf-set-selections \
+ && echo "krb5-config krb5-config/kerberos_servers string dc.corp.local" | debconf-set-selections \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends \
+      ldap-utils smbclient krb5-user dnsutils python3 python3-pip python3-ldap \
+      ca-certificates iputils-ping netcat-openbsd \
+ && rm -rf /var/lib/apt/lists/*
+RUN pip3 install --break-system-packages --no-cache-dir impacket ldap3
+WORKDIR /opt/lab
+CMD ["sleep", "infinity"]

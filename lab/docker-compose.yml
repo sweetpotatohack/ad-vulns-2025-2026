@@ -1,0 +1,56 @@
+name: ad-light-lab
+
+services:
+  dc:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile.dc
+    image: ad-light-lab-dc:local
+    container_name: ad-light-dc
+    hostname: dc
+    cap_add:
+      - SYS_ADMIN
+    domainname: corp.local
+    environment:
+      REALM: CORP.LOCAL
+      DOMAIN: CORP
+      ADMIN_PASS: "Passw0rd!123"
+    ports:
+      - "127.0.0.1:13389:389"
+      - "127.0.0.1:10088:88/tcp"
+      - "127.0.0.1:10088:88/udp"
+      - "127.0.0.1:10053:53/tcp"
+      - "127.0.0.1:10053:53/udp"
+      - "127.0.0.1:10445:445"
+    networks:
+      adlab:
+        ipv4_address: 172.28.0.10
+
+  attacker:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile.attacker
+    image: ad-light-lab-attacker:local
+    container_name: ad-light-attacker
+    hostname: attacker
+    depends_on:
+      - dc
+    dns:
+      - 172.28.0.10
+    extra_hosts:
+      - "dc.corp.local:172.28.0.10"
+      - "corp.local:172.28.0.10"
+    volumes:
+      - ./checks:/opt/lab/checks:ro
+      - ../data:/opt/lab/data:ro
+    networks:
+      adlab:
+        ipv4_address: 172.28.0.20
+    command: ["sleep", "infinity"]
+
+networks:
+  adlab:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
