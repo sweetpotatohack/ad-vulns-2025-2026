@@ -13,6 +13,7 @@
 - `docs/RECON.md` — как собрать информацию о домене/DC и проверить патч-левел.
 - `docs/TESTING-PLAN.md` — план: что тестируем в Docker (Samba/FreeIPA/389ds), что в Windows AD VM, что research-only.
 - `docs/WINDOWS-LAB.md` — требования к Windows AD-лабе (VM, сеть, доступы, снапшоты).
+- `docs/TZ-WINDOWS-AD-LAB.md` — готовое ТЗ для передачи владельцу хоста (что развернуть и какие доступы выдать).
 - `data/ad_cves_2025_2026.json` — машиночитаемый каталог (CVSS, CWE, вектор, ссылки, PoC).
 - `scripts/ad_inventory.ps1` — инвентаризация Windows/AD хоста (сборка, hotfix, роли).
 - `lab/` — лёгкая AD-совместимая лаба в Docker (Samba AD DC + attacker) для отработки разведки/инструментов; **не** воспроизводит Microsoft CVE (см. `lab/README.md`).
