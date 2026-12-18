@@ -124,3 +124,6 @@
 - `CVE-2026-4408` — https://github.com/sweetpotatohack/CVE-2026-4408 — Samba 4.24.2 file server + `samba-dcerpcd`; PoC с low-priv `lowpriv` через SAMR → `uid=1000(lowpriv)` (анонимно `rpc_s_access_denied`).
 
 - `CVE-2026-115423` — https://github.com/sweetpotatohack/CVE-2026-115423 — 389ds 3.1.2 + FreeIPA-like ACI (`allow (search)` на `userPassword` для `all`); обычный LDAP Search с `userPassword:2.5.13.18:=...` восстановил 143-байтный PBKDF2-хеш за 1432 запроса, `MATCH: True`.
+
+- `CVE-2026-2340` — https://github.com/sweetpotatohack/CVE-2026-2340 — Samba 4.24.2 + `vfs_worm`; прямая перезапись защищённого файла `STATUS_ACCESS_DENIED`, rename свежего файла поверх защищённого успешен → `VULNERABLE`.
+- `CVE-2026-1933` — https://github.com/sweetpotatohack/CVE-2026-1933 — Samba 4.24.2, шара `read only = yes`; read-only хендлер: `FSCTL_SET_REPARSE_POINT`/`GET`/`DELETE` успешны, `FILE_ATTRIBUTE_REPARSE_POINT=True` → `VULNERABLE`.
