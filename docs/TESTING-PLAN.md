@@ -33,7 +33,7 @@
 
 | Приоритет | CVE | CVSS | Что | Как проверять в Docker | Статус |
 |---|---|---|---|---|---|
-| 1 | `CVE-2026-76578` | 9.8 | FreeIPA: self-managed OTP token ACI без аутентификации | FreeIPA-контейнер (Rocky/Alma + systemd) + 389ds; LDAP ACI-запрос | todo |
+| 1 | [`CVE-2026-76578`](https://github.com/sweetpotatohack/CVE-2026-76578) | 9.8 | FreeIPA: анонимный self-managed OTP ADD → произвольный Kerberos principal → admin takeover | FreeIPA 4.13.1-9.fc44 + 389ds 3.2.0-15.fc44 (systemd-контейнер); PoC: анонимный ADD → kinit → TGT `admin@TEST.LOCAL` → GSSAPI bind `uid=admin` | **verified/published** |
 | 1 | `CVE-2026-108122` | 9.8 | FreeIPA: предсказуемый ipaNTHash при отключённой генерации NT hash | FreeIPA-контейнер + смена пароля/чтение атрибута | todo |
 | 1 | [`CVE-2026-102498`](https://github.com/sweetpotatohack/CVE-2026-102498) | 8.1 | FreeIPA/389ds: VLV ACI даёт `proxy` анонимам → proxied auth как admin → ADD под `cn=config` | 389ds 3.1.2 Docker-лаба (VLV ACI + delegated add); анонимный `ProxyAuthzControl(dn:admin)` создал `nsSlapdPlugin` entry | **verified/published** |
 | 1 | [`CVE-2026-115423`](https://github.com/sweetpotatohack/CVE-2026-115423) | 6.5 | FreeIPA/389ds: ACI `SEARCH` + ordering-фильтр → побайтовая утечка `userPassword`/`krbPrincipalKey` без VLV | 389ds 3.1.2 Docker-лаба (FreeIPA-подобная ACI); PoC восстановил 143-байтный `{PBKDF2-SHA512}`, `MATCH: True` | **verified/published** |
@@ -130,3 +130,5 @@
 
 - `CVE-2026-102498` — https://github.com/sweetpotatohack/CVE-2026-102498 — 389ds 3.1.2 + FreeIPA-подобные ACI; анонимный ADD с `ProxyAuthzControl(dn:admin)` под `cn=features,cn=config` успешен, DM подтвердил запись `nsSlapdPlugin`.
 - `CVE-2026-3012` — https://github.com/sweetpotatohack/CVE-2026-3012 — Samba 4.24.2 `cert_enroll()`; CA-дескриптор с hostname фейкового NDES и благонадёжным LDAP `cACertificate`; установлен attacker CA с HTTP и добавлен в `/etc/ssl/certs/ca-certificates.crt`.
+
+- `CVE-2026-76578` — https://github.com/sweetpotatohack/CVE-2026-76578 — FreeIPA 4.13.1 + 389ds 3.2.0-15 (Koji RPM); анонимный ADD OTP-записи с `ipatokenOwner=""` (`SELFDN`, CVE-2026-76560) и произвольными атрибутами; `krbCanonicalName: admin` без realm обходит uniqueness (CVE-2026-13097), KDC выдаёт TGT `admin@TEST.LOCAL`, GSSAPI bind → `dn: uid=admin,cn=users,cn=accounts,dc=test,dc=local` (`cn=admins`).
