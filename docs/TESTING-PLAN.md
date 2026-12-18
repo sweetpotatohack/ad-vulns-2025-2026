@@ -25,7 +25,7 @@
 | 2 | `CVE-2026-3238` | 7.5 | Samba WINS server (AD DC): DoS/SMB | Samba AD DC + WINS-запросы | todo |
 | 2 | `CVE-2026-58216` | 5.3 | Samba KDC kpasswd: OOB read | Samba AD DC + kpasswd-запросы | todo |
 | 2 | `CVE-2026-58218` | 5.3 | Samba internal DNS: TKEY cache | Samba AD DC + DNS TKEY | todo |
-| 2 | `CVE-2026-3012` | 8.0 | Samba certificate auto-enrollment GPO | Samba AD DC + GPO cert autoenrollment | todo |
+| 2 | [`CVE-2026-3012`](https://github.com/sweetpotatohack/CVE-2026-3012) | 8.0 | Samba: CA-сертификат для auto-enrollment GPO тянется по HTTP без проверки | Samba 4.24.2 Docker-лаба + фейковый NDES HTTP-сервер; PoC вызвал `cert_enroll()` → attacker CA установлен в `ca-certificates.crt` | **verified/published** |
 | 3 | `CVE-2025-10230` | 10.0 | Samba WINS hook: command injection (NetBIOS names) | Samba AD DC/NBNS с wins hook | todo |
 | 3 | `CVE-2026-1933` | 7.1 | Samba reparse points, read only = yes | Samba share + SMB-клиент | todo |
 
@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | 1 | `CVE-2026-76578` | 9.8 | FreeIPA: self-managed OTP token ACI без аутентификации | FreeIPA-контейнер (Rocky/Alma + systemd) + 389ds; LDAP ACI-запрос | todo |
 | 1 | `CVE-2026-108122` | 9.8 | FreeIPA: предсказуемый ipaNTHash при отключённой генерации NT hash | FreeIPA-контейнер + смена пароля/чтение атрибута | todo |
-| 1 | `CVE-2026-102498` | 8.1 | FreeIPA: VLV feature ACI даёт proxy-право анонимам | FreeIPA/389ds + VLV-запрос (связано с CVE-2026-115422) | todo |
+| 1 | [`CVE-2026-102498`](https://github.com/sweetpotatohack/CVE-2026-102498) | 8.1 | FreeIPA/389ds: VLV ACI даёт `proxy` анонимам → proxied auth как admin → ADD под `cn=config` | 389ds 3.1.2 Docker-лаба (VLV ACI + delegated add); анонимный `ProxyAuthzControl(dn:admin)` создал `nsSlapdPlugin` entry | **verified/published** |
 | 1 | [`CVE-2026-115423`](https://github.com/sweetpotatohack/CVE-2026-115423) | 6.5 | FreeIPA/389ds: ACI `SEARCH` + ordering-фильтр → побайтовая утечка `userPassword`/`krbPrincipalKey` без VLV | 389ds 3.1.2 Docker-лаба (FreeIPA-подобная ACI); PoC восстановил 143-байтный `{PBKDF2-SHA512}`, `MATCH: True` | **verified/published** |
 | 2 | `CVE-2026-90958` | 9.1 | FreeIPA: SMB/NTLM не увеличивает счётчик lockout | FreeIPA + AD-trust/SMB (сложно: нужен trust) | todo |
 | 2 | `CVE-2026-11861` | 9.6 | FreeIPA: обход аутентификации AD-пользователей при trust | FreeIPA + AD trust (нужен второй DC) | todo |
@@ -127,3 +127,6 @@
 
 - `CVE-2026-2340` — https://github.com/sweetpotatohack/CVE-2026-2340 — Samba 4.24.2 + `vfs_worm`; прямая перезапись защищённого файла `STATUS_ACCESS_DENIED`, rename свежего файла поверх защищённого успешен → `VULNERABLE`.
 - `CVE-2026-1933` — https://github.com/sweetpotatohack/CVE-2026-1933 — Samba 4.24.2, шара `read only = yes`; read-only хендлер: `FSCTL_SET_REPARSE_POINT`/`GET`/`DELETE` успешны, `FILE_ATTRIBUTE_REPARSE_POINT=True` → `VULNERABLE`.
+
+- `CVE-2026-102498` — https://github.com/sweetpotatohack/CVE-2026-102498 — 389ds 3.1.2 + FreeIPA-подобные ACI; анонимный ADD с `ProxyAuthzControl(dn:admin)` под `cn=features,cn=config` успешен, DM подтвердил запись `nsSlapdPlugin`.
+- `CVE-2026-3012` — https://github.com/sweetpotatohack/CVE-2026-3012 — Samba 4.24.2 `cert_enroll()`; CA-дескриптор с hostname фейкового NDES и благонадёжным LDAP `cACertificate`; установлен attacker CA с HTTP и добавлен в `/etc/ssl/certs/ca-certificates.crt`.
