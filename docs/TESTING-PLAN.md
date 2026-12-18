@@ -18,8 +18,8 @@
 
 | Приоритет | CVE | CVSS | Что | Как проверять в Docker | Статус |
 |---|---|---|---|---|---|
-| 1 | `CVE-2026-58222` | 8.8 | Samba AD DC: LDAP filter injection + improper authorization | Samba AD DC + LDAP-запросы; нужен уязвимый билд Samba (до фикса) | todo |
-| 1 | `CVE-2026-58221` | 8.8 | Samba AD DC: improper authorization, low-privilege domain user | Samba AD DC + учётка alice/bob; уязвимый билд | todo |
+| 1 | [`CVE-2026-58222`](https://github.com/sweetpotatohack/CVE-2026-58222) | 8.8 | Samba AD DC: LDAP Compare injection → раскрытие `msKds-RootKeyData` (gMSA) | Samba 4.24.4 Docker-лаба; PoC восстановил оба 64-байтных KDS root key, `MATCH: True` с эталоном | **verified/published** |
+| 1 | [`CVE-2026-58221`](https://github.com/sweetpotatohack/CVE-2026-58221) | 8.8 | Samba AD DC: low-priv LDAP modify `@MODULES` → обход ACL / domain takeover | Samba 4.24.4 Docker-лаба; safe-write PoC → `VULNERABLE` | **verified/published** |
 | 1 | `CVE-2026-4408` | 9.0 | Samba: misconfig check password script (file servers / classic DC) | Samba AD DC с опцией check password script | todo |
 | 1 | `CVE-2026-4480` | 9.0 | Samba printing: command injection в print command | Samba с включённым printing subsystem | todo |
 | 2 | `CVE-2026-3238` | 7.5 | Samba WINS server (AD DC): DoS/SMB | Samba AD DC + WINS-запросы | todo |
@@ -114,3 +114,8 @@
 - Для Samba CVE: собрать контейнер с уязвимой версией Samba (пин версии/исходники) и прогнать сценарии; результаты — в `docs/cves/<CVE>.md` и отдельные PoC.
 - Для FreeIPA: поднять FreeIPA-контейнер (systemd) / 389ds-контейнер; проверить CVE-2026-102498, 115423, 76578, 11610 и др.
 - Для Windows: Windows Server 2022/2025 eval VM + AD DS/AD CS/AD FS (KVM/Hyper-V/VMware), снапшоты pre/post patch; атакующий — Kali/Windows.
+
+## Результаты (verified/published)
+
+- `CVE-2026-58222` — https://github.com/sweetpotatohack/CVE-2026-58222 — Samba 4.24.4 lab; LDAP Compare oracle восстановил 2 × 64-байтных `msKds-RootKeyData`; сверка с `samba-tool ... --show-secrets --json`: `MATCH: True`.
+- `CVE-2026-58221` — https://github.com/sweetpotatohack/CVE-2026-58221 — Samba 4.24.4 lab; safe-write в `@MODULES/@LIST` от `lowpriv` подтверждён (`VULNERABLE`).
