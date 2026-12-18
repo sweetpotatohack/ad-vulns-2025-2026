@@ -36,13 +36,13 @@
 | 1 | `CVE-2026-76578` | 9.8 | FreeIPA: self-managed OTP token ACI без аутентификации | FreeIPA-контейнер (Rocky/Alma + systemd) + 389ds; LDAP ACI-запрос | todo |
 | 1 | `CVE-2026-108122` | 9.8 | FreeIPA: предсказуемый ipaNTHash при отключённой генерации NT hash | FreeIPA-контейнер + смена пароля/чтение атрибута | todo |
 | 1 | `CVE-2026-102498` | 8.1 | FreeIPA: VLV feature ACI даёт proxy-право анонимам | FreeIPA/389ds + VLV-запрос (связано с CVE-2026-115422) | todo |
-| 1 | `CVE-2026-115423` | 6.5 | FreeIPA: ACI presence-check на password/Kerberos key | FreeIPA/389ds + LDAP presence-фильтры | todo |
+| 1 | [`CVE-2026-115423`](https://github.com/sweetpotatohack/CVE-2026-115423) | 6.5 | FreeIPA/389ds: ACI `SEARCH` + ordering-фильтр → побайтовая утечка `userPassword`/`krbPrincipalKey` без VLV | 389ds 3.1.2 Docker-лаба (FreeIPA-подобная ACI); PoC восстановил 143-байтный `{PBKDF2-SHA512}`, `MATCH: True` | **verified/published** |
 | 2 | `CVE-2026-90958` | 9.1 | FreeIPA: SMB/NTLM не увеличивает счётчик lockout | FreeIPA + AD-trust/SMB (сложно: нужен trust) | todo |
 | 2 | `CVE-2026-11861` | 9.6 | FreeIPA: обход аутентификации AD-пользователей при trust | FreeIPA + AD trust (нужен второй DC) | todo |
 | 2 | `CVE-2026-18147` | 8.1 | FreeIPA Web UI: unauth DOM XSS | FreeIPA-контейнер + HTTP | todo |
 | 2 | `CVE-2026-19550` | 8.2 | FreeIPA: trust-fetch-domains read-only permission | FreeIPA-контейнер + CLI/API | todo |
-| 3 | `CVE-2026-11610` | 8.8 | 389ds: heap overflow в SASL I/O | 389ds Docker (у нас уже есть образ 389ds/dirsrv) | todo |
-| 3 | `CVE-2026-11774` | 7.6 | 389ds: integer overflow в SASL I/O | 389ds Docker + SASL bind | todo |
+| 3 | `CVE-2026-11610` | 8.8 | 389ds: heap overflow в SASL I/O (DoS; нужен SASL bind SSF>0) | публичного PoC нет; 11610 — DoS (не тестируем), 11774 — RCE/DoS без PoC | skipped (DoS/no PoC) |
+| 3 | `CVE-2026-11774` | 7.6 | 389ds: integer overflow в SASL I/O (RCE/DoS; нужен SASL bind SSF>0) | публичного PoC нет; требуется своя разработка | backlog |
 | 3 | `CVE-2026-76561` | 7.2 | Dogtag PKI (FreeIPA CA): импорт профиля | FreeIPA/Dogtag контейнер | todo |
 | 3 | `CVE-2026-13097` | 8.7 | FreeIPA: uniqueness constraint Kerberos principal → EoP | FreeIPA-контейнер | todo |
 | 3 | `CVE-2026-107934` | 9.1 | FreeIPA: krbPrincipalMatch → host→domain admin | FreeIPA-контейнер + host-учётка | todo |
@@ -122,3 +122,5 @@
 
 - `CVE-2026-4480` — https://github.com/sweetpotatohack/CVE-2026-4480 — Samba 4.24.2 print server; PoC без кредов (guest) через spoolss → `uid=65534(nobody)`.
 - `CVE-2026-4408` — https://github.com/sweetpotatohack/CVE-2026-4408 — Samba 4.24.2 file server + `samba-dcerpcd`; PoC с low-priv `lowpriv` через SAMR → `uid=1000(lowpriv)` (анонимно `rpc_s_access_denied`).
+
+- `CVE-2026-115423` — https://github.com/sweetpotatohack/CVE-2026-115423 — 389ds 3.1.2 + FreeIPA-like ACI (`allow (search)` на `userPassword` для `all`); обычный LDAP Search с `userPassword:2.5.13.18:=...` восстановил 143-байтный PBKDF2-хеш за 1432 запроса, `MATCH: True`.
