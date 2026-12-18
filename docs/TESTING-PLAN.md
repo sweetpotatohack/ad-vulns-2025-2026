@@ -21,7 +21,7 @@
 | 1 | [`CVE-2026-58222`](https://github.com/sweetpotatohack/CVE-2026-58222) | 8.8 | Samba AD DC: LDAP Compare injection → раскрытие `msKds-RootKeyData` (gMSA) | Samba 4.24.4 Docker-лаба; PoC восстановил оба 64-байтных KDS root key, `MATCH: True` с эталоном | **verified/published** |
 | 1 | [`CVE-2026-58221`](https://github.com/sweetpotatohack/CVE-2026-58221) | 8.8 | Samba AD DC: low-priv LDAP modify `@MODULES` → обход ACL / domain takeover | Samba 4.24.4 Docker-лаба; safe-write PoC → `VULNERABLE` | **verified/published** |
 | 1 | `CVE-2026-4408` | 9.0 | Samba: misconfig check password script (file servers / classic DC) | Samba AD DC с опцией check password script | todo |
-| 1 | `CVE-2026-4480` | 9.0 | Samba printing: command injection в print command | Samba с включённым printing subsystem | todo |
+| 1 | [`CVE-2026-4480`](https://github.com/sweetpotatohack/CVE-2026-4480) | 10.0 | Samba printing: unauthenticated RCE через `%J` в print command | Samba 4.24.2 Docker-лаба; PoC (гость) → `uid=65534(nobody)`, `RCE CONFIRMED` | **verified/published** |
 | 2 | `CVE-2026-3238` | 7.5 | Samba WINS server (AD DC): DoS/SMB | Samba AD DC + WINS-запросы | todo |
 | 2 | `CVE-2026-58216` | 5.3 | Samba KDC kpasswd: OOB read | Samba AD DC + kpasswd-запросы | todo |
 | 2 | `CVE-2026-58218` | 5.3 | Samba internal DNS: TKEY cache | Samba AD DC + DNS TKEY | todo |
@@ -119,3 +119,6 @@
 
 - `CVE-2026-58222` — https://github.com/sweetpotatohack/CVE-2026-58222 — Samba 4.24.4 lab; LDAP Compare oracle восстановил 2 × 64-байтных `msKds-RootKeyData`; сверка с `samba-tool ... --show-secrets --json`: `MATCH: True`.
 - `CVE-2026-58221` — https://github.com/sweetpotatohack/CVE-2026-58221 — Samba 4.24.4 lab; safe-write в `@MODULES/@LIST` от `lowpriv` подтверждён (`VULNERABLE`).
+
+- `CVE-2026-4480` — https://github.com/sweetpotatohack/CVE-2026-4480 — Samba 4.24.2 print server; PoC без кредов (guest) через spoolss → `uid=65534(nobody)`.
+- `CVE-2026-4408` — https://github.com/sweetpotatohack/CVE-2026-4408 — Samba 4.24.2 file server + `samba-dcerpcd`; PoC с low-priv `lowpriv` через SAMR → `uid=1000(lowpriv)` (анонимно `rpc_s_access_denied`).
