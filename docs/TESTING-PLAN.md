@@ -26,7 +26,7 @@
 | 2 | `CVE-2026-58216` | 5.3 | Samba KDC kpasswd: OOB read | Samba AD DC + kpasswd-запросы | todo |
 | 2 | `CVE-2026-58218` | 5.3 | Samba internal DNS: TKEY cache | Samba AD DC + DNS TKEY | todo |
 | 2 | [`CVE-2026-3012`](https://github.com/sweetpotatohack/CVE-2026-3012) | 8.0 | Samba: CA-сертификат для auto-enrollment GPO тянется по HTTP без проверки | Samba 4.24.2 Docker-лаба + фейковый NDES HTTP-сервер; PoC вызвал `cert_enroll()` → attacker CA установлен в `ca-certificates.crt` | **verified/published** |
-| 3 | `CVE-2025-10230` | 10.0 | Samba WINS hook: command injection (NetBIOS names) | Samba AD DC/NBNS с wins hook | todo |
+| 1 | [`CVE-2025-10230`](https://github.com/sweetpotatohack/CVE-2025-10230) | 10.0 | Samba AD DC: RCE через инъекцию в `wins hook` (NetBIOS name) | Samba 4.22.4 Docker-лаба (AD DC, `wins support=yes`, `wins hook`); WINS-пакет с именем `$(id)` → hook log `add uid=0(root) ...` | **verified/published** |
 | 3 | `CVE-2026-1933` | 7.1 | Samba reparse points, read only = yes | Samba share + SMB-клиент | todo |
 
 ### FreeIPA / 389 Directory Server
@@ -135,3 +135,4 @@
 
 - `CVE-2026-18147` — https://github.com/sweetpotatohack/CVE-2026-18147 — FreeIPA 4.13.1 Web UI `LoginScreen.js`: `redirect()` вставляет `url` из query в HTML без экранирования после успешного `reset_password`; браузерный PoC (Chromium/CDP) подтвердил выполнение `onerror` (`XSS_PWNED_18147`). Фикс — `5db40d1b9f` (release-4-13-5+).
 - `CVE-2026-108122` — https://github.com/sweetpotatohack/CVE-2026-108122 — FreeIPA 4.13.1-9.fc44 + Samba ipasam (adtrust): после `ipa config-mod --delattr ipaconfigstring=AllowNThash` новый пользователь получил 16 нулевых байт в `ipaNTHash`; `rpcclient -U withoutnthash --pw-nt-hash --password 00000000000000000000000000000000 -c enumtrust` → rc=0; контрольные сценарии (реальный пароль / чужой нулевой / валидный хеш) корректны. Фикс — коммит `cf7817c5c1` в `ipa-sam`.
+- `CVE-2025-10230` — https://github.com/sweetpotatohack/CVE-2025-10230 — Samba 4.22.4 AD DC + WINS + wins hook; UDP/137 WINS multi-home registration packet (opcode 0xF) с NetBIOS-именем `$(id)` → `sh -c` в `wins_hook()` выполнил подстановку, в `/tmp/wins_hook.log` появилось `add uid=0(root) gid=0(root) ...`; фикс — `f25e8ccf0d` (4.23.2 / 4.22.5 / 4.21.9).
