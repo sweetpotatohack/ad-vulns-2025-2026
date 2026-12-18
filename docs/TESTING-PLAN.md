@@ -39,7 +39,7 @@
 | 1 | [`CVE-2026-115423`](https://github.com/sweetpotatohack/CVE-2026-115423) | 6.5 | FreeIPA/389ds: ACI `SEARCH` + ordering-фильтр → побайтовая утечка `userPassword`/`krbPrincipalKey` без VLV | 389ds 3.1.2 Docker-лаба (FreeIPA-подобная ACI); PoC восстановил 143-байтный `{PBKDF2-SHA512}`, `MATCH: True` | **verified/published** |
 | 2 | `CVE-2026-90958` | 9.1 | FreeIPA: SMB/NTLM не увеличивает счётчик lockout | FreeIPA + AD-trust/SMB (сложно: нужен trust) | todo |
 | 2 | `CVE-2026-11861` | 9.6 | FreeIPA: обход аутентификации AD-пользователей при trust | FreeIPA + AD trust (нужен второй DC) | todo |
-| 2 | `CVE-2026-18147` | 8.1 | FreeIPA Web UI: unauth DOM XSS | FreeIPA-контейнер + HTTP | todo |
+| 2 | [`CVE-2026-18147`](https://github.com/sweetpotatohack/CVE-2026-18147) | 8.1 | FreeIPA Web UI: DOM XSS на странице сброса пароля (`url` без экранирования) | FreeIPA 4.13.1-9.fc44 Docker-лаба + Chromium/CDP; `?url="><img onerror=...>` → XSS после сброса пароля, title `XSS_PWNED_18147` | **verified/published** |
 | 2 | `CVE-2026-19550` | 8.2 | FreeIPA: trust-fetch-domains read-only permission | FreeIPA-контейнер + CLI/API | todo |
 | 3 | `CVE-2026-11610` | 8.8 | 389ds: heap overflow в SASL I/O (DoS; нужен SASL bind SSF>0) | публичного PoC нет; 11610 — DoS (не тестируем), 11774 — RCE/DoS без PoC | skipped (DoS/no PoC) |
 | 3 | `CVE-2026-11774` | 7.6 | 389ds: integer overflow в SASL I/O (RCE/DoS; нужен SASL bind SSF>0) | публичного PoC нет; требуется своя разработка | backlog |
@@ -132,3 +132,5 @@
 - `CVE-2026-3012` — https://github.com/sweetpotatohack/CVE-2026-3012 — Samba 4.24.2 `cert_enroll()`; CA-дескриптор с hostname фейкового NDES и благонадёжным LDAP `cACertificate`; установлен attacker CA с HTTP и добавлен в `/etc/ssl/certs/ca-certificates.crt`.
 
 - `CVE-2026-76578` — https://github.com/sweetpotatohack/CVE-2026-76578 — FreeIPA 4.13.1 + 389ds 3.2.0-15 (Koji RPM); анонимный ADD OTP-записи с `ipatokenOwner=""` (`SELFDN`, CVE-2026-76560) и произвольными атрибутами; `krbCanonicalName: admin` без realm обходит uniqueness (CVE-2026-13097), KDC выдаёт TGT `admin@TEST.LOCAL`, GSSAPI bind → `dn: uid=admin,cn=users,cn=accounts,dc=test,dc=local` (`cn=admins`).
+
+- `CVE-2026-18147` — https://github.com/sweetpotatohack/CVE-2026-18147 — FreeIPA 4.13.1 Web UI `LoginScreen.js`: `redirect()` вставляет `url` из query в HTML без экранирования после успешного `reset_password`; браузерный PoC (Chromium/CDP) подтвердил выполнение `onerror` (`XSS_PWNED_18147`). Фикс — `5db40d1b9f` (release-4-13-5+).
