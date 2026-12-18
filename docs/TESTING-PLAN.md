@@ -1,0 +1,116 @@
+# План тестирования и публикации AD CVE
+
+Статусы: `todo` → `in-lab` → `verified` → `published`. Публикуем только то, что реально подтверждено в лабе; остальное — research-only.
+
+## Правила
+
+- **DoS не тестируем** (нельзя нагружать прод/цель; в активные проверки не входит).
+- **Windows-only Microsoft CVE** проверяются только в Windows AD VM (AD DS/AD CS/AD FS), не в Samba-лабе.
+- **Samba/FreeIPA/389ds CVE** можно проверять в Docker-лабах (Samba AD DC уже поднят; 389ds/FreeIPA контейнеры добавляются).
+- Публикуем PoC только после воспроизведения в лабе; для остальных — описание, root cause, ссылки.
+
+## Этап 1 — Docker-лабы (можно начинать сейчас)
+
+Текущая лаба: `lab/` — Samba AD DC 4.17 + attacker (LDAP/Kerberos/SMB/DNS), см. `lab/README.md`.
+Она проверяет разведку/поверхность AD-протоколов. Для CVE-проверок нужен **уязвимый билд** конкретной версии (пин/сборка из исходников), а не пропатченный Debian-пакет.
+
+### Samba AD DC / Samba
+
+| Приоритет | CVE | CVSS | Что | Как проверять в Docker | Статус |
+|---|---|---|---|---|---|
+| 1 | `CVE-2026-58222` | 8.8 | Samba AD DC: LDAP filter injection + improper authorization | Samba AD DC + LDAP-запросы; нужен уязвимый билд Samba (до фикса) | todo |
+| 1 | `CVE-2026-58221` | 8.8 | Samba AD DC: improper authorization, low-privilege domain user | Samba AD DC + учётка alice/bob; уязвимый билд | todo |
+| 1 | `CVE-2026-4408` | 9.0 | Samba: misconfig check password script (file servers / classic DC) | Samba AD DC с опцией check password script | todo |
+| 1 | `CVE-2026-4480` | 9.0 | Samba printing: command injection в print command | Samba с включённым printing subsystem | todo |
+| 2 | `CVE-2026-3238` | 7.5 | Samba WINS server (AD DC): DoS/SMB | Samba AD DC + WINS-запросы | todo |
+| 2 | `CVE-2026-58216` | 5.3 | Samba KDC kpasswd: OOB read | Samba AD DC + kpasswd-запросы | todo |
+| 2 | `CVE-2026-58218` | 5.3 | Samba internal DNS: TKEY cache | Samba AD DC + DNS TKEY | todo |
+| 2 | `CVE-2026-3012` | 8.0 | Samba certificate auto-enrollment GPO | Samba AD DC + GPO cert autoenrollment | todo |
+| 3 | `CVE-2025-10230` | 10.0 | Samba WINS hook: command injection (NetBIOS names) | Samba AD DC/NBNS с wins hook | todo |
+| 3 | `CVE-2026-1933` | 7.1 | Samba reparse points, read only = yes | Samba share + SMB-клиент | todo |
+
+### FreeIPA / 389 Directory Server
+
+| Приоритет | CVE | CVSS | Что | Как проверять в Docker | Статус |
+|---|---|---|---|---|---|
+| 1 | `CVE-2026-76578` | 9.8 | FreeIPA: self-managed OTP token ACI без аутентификации | FreeIPA-контейнер (Rocky/Alma + systemd) + 389ds; LDAP ACI-запрос | todo |
+| 1 | `CVE-2026-108122` | 9.8 | FreeIPA: предсказуемый ipaNTHash при отключённой генерации NT hash | FreeIPA-контейнер + смена пароля/чтение атрибута | todo |
+| 1 | `CVE-2026-102498` | 8.1 | FreeIPA: VLV feature ACI даёт proxy-право анонимам | FreeIPA/389ds + VLV-запрос (связано с CVE-2026-115422) | todo |
+| 1 | `CVE-2026-115423` | 6.5 | FreeIPA: ACI presence-check на password/Kerberos key | FreeIPA/389ds + LDAP presence-фильтры | todo |
+| 2 | `CVE-2026-90958` | 9.1 | FreeIPA: SMB/NTLM не увеличивает счётчик lockout | FreeIPA + AD-trust/SMB (сложно: нужен trust) | todo |
+| 2 | `CVE-2026-11861` | 9.6 | FreeIPA: обход аутентификации AD-пользователей при trust | FreeIPA + AD trust (нужен второй DC) | todo |
+| 2 | `CVE-2026-18147` | 8.1 | FreeIPA Web UI: unauth DOM XSS | FreeIPA-контейнер + HTTP | todo |
+| 2 | `CVE-2026-19550` | 8.2 | FreeIPA: trust-fetch-domains read-only permission | FreeIPA-контейнер + CLI/API | todo |
+| 3 | `CVE-2026-11610` | 8.8 | 389ds: heap overflow в SASL I/O | 389ds Docker (у нас уже есть образ 389ds/dirsrv) | todo |
+| 3 | `CVE-2026-11774` | 7.6 | 389ds: integer overflow в SASL I/O | 389ds Docker + SASL bind | todo |
+| 3 | `CVE-2026-76561` | 7.2 | Dogtag PKI (FreeIPA CA): импорт профиля | FreeIPA/Dogtag контейнер | todo |
+| 3 | `CVE-2026-13097` | 8.7 | FreeIPA: uniqueness constraint Kerberos principal → EoP | FreeIPA-контейнер | todo |
+| 3 | `CVE-2026-107934` | 9.1 | FreeIPA: krbPrincipalMatch → host→domain admin | FreeIPA-контейнер + host-учётка | todo |
+
+## Этап 2 — Windows AD VM (приоритет по 200 Microsoft CVE)
+
+Отобрано объединение: CISA KEV, CVSS >= 9.0, unauth network RCE, наличие выделенного публичного PoC. Для каждого нужна Windows Server VM с ролью и снапшотом до патча.
+
+| # | CVE | Компонент | CVSS | Влияние | Условия | KEV | Публичный PoC | Что нужно в лабе |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [CVE-2026-119948](cves/CVE-2026-119948.md) | AD DS | 7.5 | RCE | auth/network |  | 1337or420/cve-2026-119948-windows-ad-rce | Windows Server DC (AD DS) |
+| 2 | [CVE-2026-118148](cves/CVE-2026-118148.md) | AD DS | 8.8 | EoP | auth/network |  | Dannners/CVE-2026-118148_POC | Windows Server DC (AD DS) |
+| 3 | [CVE-2026-96222](cves/CVE-2026-96222.md) | AD FS | 7.4 | Spoofing | unauth/network |  | hashgraph-online/cve-2026-96222-ad-fs-certificate-trust | Windows Server + AD FS |
+| 4 | [CVE-2026-54121](cves/CVE-2026-54121.md) | AD CS | 8.8 | EoP | auth/network |  | aniqfakhrul/CVE-2026-54121 | Windows Server + AD CS |
+| 5 | [CVE-2026-33826](cves/CVE-2026-33826.md) | AD DS | 8.0 | RCE | auth/adjacent |  | kaleth4/CVE-2026-33826 | Windows Server DC (AD DS) |
+| 6 | [CVE-2026-27912](cves/CVE-2026-27912.md) | Kerberos | 8.0 | EoP | auth/adjacent |  | Semperis-Community/ResetNightmare | DC / KDC |
+| 7 | [CVE-2026-26128](cves/CVE-2026-26128.md) | SMB | 7.8 | EoP | auth/local |  | jarnovandenbrink/CVE-2026-26128 | Windows SMB server/client |
+| 8 | [CVE-2026-25177](cves/CVE-2026-25177.md) | AD DS | 8.8 | EoP | auth/network |  | danaug23/detect_CVE-2026-25177 | Windows Server DC (AD DS) |
+| 9 | [CVE-2026-24294](cves/CVE-2026-24294.md) | SMB | 7.8 | EoP | auth/local |  | 0xNDI/CVE-2026-24294 | Windows SMB server/client |
+| 10 | [CVE-2025-59284](cves/CVE-2025-59284.md) | NTLM | 3.3 | Spoofing | unauth/local |  | lytnc/CVE-2025-59284-PoC | Windows client/server |
+| 11 | [CVE-2025-54918](cves/CVE-2025-54918.md) | NTLM | 8.8 | EoP | auth/network |  | Wh0am123/CVE-2025-54918-POC | Windows client/server |
+| 12 | [CVE-2025-53779](cves/CVE-2025-53779.md) | Kerberos | 7.2 | EoP | auth/network |  | b5null/Invoke-BadSuccessor.ps1 | DC / KDC |
+| 13 | [CVE-2025-29810](cves/CVE-2025-29810.md) | AD DS | 7.5 | EoP | auth/network |  | aleongx/CVE-2025-29810-check | Windows Server DC (AD DS) |
+| 14 | [CVE-2025-27740](cves/CVE-2025-27740.md) | AD CS | 8.8 | EoP | auth/network |  | Dannners/CVE-2025-27740_POC | Windows Server + AD CS |
+| 15 | [CVE-2025-21293](cves/CVE-2025-21293.md) | AD DS | 8.8 | Other | unknown/unknown |  | ahmedumarehman/CVE-2025-21293 | Windows Server DC (AD DS) |
+| 16 | [CVE-2026-72936](cves/CVE-2026-72936.md) | SMB | 8.1 | RCE | unauth/network |  | — | Windows SMB server/client |
+| 17 | [CVE-2026-69546](cves/CVE-2026-69546.md) | AD DS | 8.1 | RCE | unauth/network |  | — | Windows Server DC (AD DS) |
+| 18 | [CVE-2026-69524](cves/CVE-2026-69524.md) | AD DS | 8.1 | RCE | unauth/network |  | — | Windows Server DC (AD DS) |
+| 19 | [CVE-2026-62795](cves/CVE-2026-62795.md) | LDAP | 8.8 | RCE | unauth/network |  | — | DC / Windows LDAP |
+| 20 | [CVE-2026-62785](cves/CVE-2026-62785.md) | LDAP | 8.8 | RCE | unauth/network |  | — | DC / Windows LDAP |
+| 21 | [CVE-2026-57089](cves/CVE-2026-57089.md) | SMB | 7.5 | RCE | unauth/network |  | — | Windows SMB server/client |
+| 22 | [CVE-2026-49164](cves/CVE-2026-49164.md) | AD DS | 8.1 | RCE | unauth/network |  | — | Windows Server DC (AD DS) |
+| 23 | [CVE-2025-50169](cves/CVE-2025-50169.md) | SMB | 7.5 | RCE | unauth/network |  | — | Windows SMB server/client |
+| 24 | [CVE-2025-26670](cves/CVE-2025-26670.md) | LDAP | 8.1 | RCE | unauth/network |  | — | DC / Windows LDAP |
+| 25 | [CVE-2025-26663](cves/CVE-2025-26663.md) | LDAP | 8.1 | RCE | unauth/network |  | — | DC / Windows LDAP |
+| 26 | [CVE-2026-70229](cves/CVE-2026-70229.md) | AD DS | 8.1 | RCE | unauth/network |  | oOSH4rpZOo/CVE-2026-70229 | Windows Server DC (AD DS) |
+| 27 | [CVE-2026-49179](cves/CVE-2026-49179.md) | AD DS | 8.8 | RCE | unauth/network |  | overgrowncarrot1/CVE-2026-49179-Active-Directory-WriteSPNScript-Command-Injection | Windows Server DC (AD DS) |
+| 28 | [CVE-2026-85844](cves/CVE-2026-85844.md) | Kerberos | 9.8 | EoP | unauth/network |  | — | DC / KDC |
+| 29 | [CVE-2026-96252](cves/CVE-2026-96252.md) | AD FS | 9.1 | Spoofing | unauth/network |  | — | Windows Server + AD FS |
+| 30 | [CVE-2025-21311](cves/CVE-2025-21311.md) | NTLM | 9.8 | Other | unknown/unknown |  | — | Windows client/server |
+| 31 | [CVE-2026-72982](cves/CVE-2026-72982.md) | Netlogon | 9.8 | RCE | unauth/network |  | — | DC (Netlogon) |
+| 32 | [CVE-2026-119958](cves/CVE-2026-119958.md) | LDAP | 9.8 | RCE | unauth/network |  | googlesky/CVE-2026-119958 | DC / Windows LDAP |
+| 33 | [CVE-2026-41089](cves/CVE-2026-41089.md) | Netlogon | 9.8 | RCE | unauth/network |  | 0xABCD01/CVE-2026-41089 | DC (Netlogon) |
+| 34 | [CVE-2026-56155](cves/CVE-2026-56155.md) | AD FS | 7.8 | EoP | auth/local | да | — | Windows Server + AD FS |
+| 35 | [CVE-2025-24054](cves/CVE-2025-24054.md) | NTLM | 6.5 | Spoofing | unauth/network | да | — | Windows client/server |
+| 36 | [CVE-2025-33073](cves/CVE-2025-33073.md) | SMB | 8.8 | EoP | auth/network | да | mverschu/CVE-2025-33073 | Windows SMB server/client |
+
+Всего в очереди этапа 2: **36** CVE. Полное описание каждого — `docs/cves/<CVE>.md`.
+
+### Первая волна (рекомендую):
+
+1. `CVE-2026-119958` — LDAP 9.8 unauth RCE, PoC `googlesky/CVE-2026-119958`.
+2. `CVE-2026-41089` — Netlogon 9.8 unauth RCE, PoC `0xABCD01/CVE-2026-41089`.
+3. `CVE-2026-54121` — AD CS 8.8 (Certighost), PoC `aniqfakhrul/CVE-2026-54121`.
+4. `CVE-2026-27912` — Kerberos 8.0 ResetNightmare, PoC `Semperis-Community/ResetNightmare`.
+5. `CVE-2025-33073` — SMB 8.8 KEV, PoC `mverschu/CVE-2025-33073`.
+6. `CVE-2026-56155` — AD FS 7.8 KEV (PoC искать/разрабатывать).
+7. `CVE-2026-70229`, `CVE-2026-118148`, `CVE-2026-49179` — AD DS 8.x, есть PoC.
+
+## Этап 3 — research-only / backlog
+
+- Остальные Microsoft AD CVE из каталога (164 шт.) — описания, root cause, патчи, ссылки; активная проверка не планируется до появления PoC/условий.
+- DoS-записи — только справочник, не тестируем.
+- Локальные EoP без публичного PoC — проверяются по патч-левелу (`scripts/ad_inventory.ps1`).
+
+## Инфраструктура для следующих шагов
+
+- Сейчас: `lab/` (Samba AD DC + attacker) — готово; `lab/run.sh`.
+- Для Samba CVE: собрать контейнер с уязвимой версией Samba (пин версии/исходники) и прогнать сценарии; результаты — в `docs/cves/<CVE>.md` и отдельные PoC.
+- Для FreeIPA: поднять FreeIPA-контейнер (systemd) / 389ds-контейнер; проверить CVE-2026-102498, 115423, 76578, 11610 и др.
+- Для Windows: Windows Server 2022/2025 eval VM + AD DS/AD CS/AD FS (KVM/Hyper-V/VMware), снапшоты pre/post patch; атакующий — Kali/Windows.

@@ -11,6 +11,7 @@
 - `docs/CATALOG.md` — сводная таблица и приоритеты.
 - `docs/cves/<CVE>.md` — по странице на каждый CVE (что/почему/как эксплуатировать/фикс).
 - `docs/RECON.md` — как собрать информацию о домене/DC и проверить патч-левел.
+- `docs/TESTING-PLAN.md` — план: что тестируем в Docker (Samba/FreeIPA/389ds), что в Windows AD VM, что research-only.
 - `data/ad_cves_2025_2026.json` — машиночитаемый каталог (CVSS, CWE, вектор, ссылки, PoC).
 - `scripts/ad_inventory.ps1` — инвентаризация Windows/AD хоста (сборка, hotfix, роли).
 - `lab/` — лёгкая AD-совместимая лаба в Docker (Samba AD DC + attacker) для отработки разведки/инструментов; **не** воспроизводит Microsoft CVE (см. `lab/README.md`).
